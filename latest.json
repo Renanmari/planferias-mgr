@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:56:38.246631+00:00",
+  "updated_at": "2026-11-29T17:38:20.720074+00:00",
   "source": "SerpApi / Google Flights",
   "status": "completed",
   "offers": [
@@ -8,7 +8,153 @@
       "origin": "GRU",
       "destination": "MCO",
       "depart": "2027-01-24",
-      "returnDate": "2027-02-08",
+      "returnDate": "2027-02-09",
+      "priceTotal": 12132,
+      "currency": "BRL",
+      "source": "SerpApi / Google Flights",
+      "priceType": "roundtrip_selection",
+      "roundTripConfirmed": true,
+      "passengers": {
+        "adults": 2,
+        "children": 1
+      },
+      "outboundFlights": [
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+            "id": "GRU",
+            "time": "2027-01-24 21:45"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional Pierre Elliott Trudeau",
+            "id": "YUL",
+            "time": "2027-01-25 06:10"
+          },
+          "duration": 625,
+          "airplane": "Boeing 787",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Economy",
+          "flight_number": "AC 97",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1255 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional Pierre Elliott Trudeau",
+            "id": "YUL",
+            "time": "2027-01-25 08:50"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Orlando",
+            "id": "MCO",
+            "time": "2027-01-25 12:25"
+          },
+          "duration": 215,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Economy",
+          "flight_number": "AC 1634",
+          "legroom": "76 cm",
+          "extensions": [
+            "Average legroom (76 cm)",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 442 kg"
+          ],
+          "plane_and_crew_by": "Air Canada Rouge"
+        }
+      ],
+      "returnFlights": [
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de Orlando",
+            "id": "MCO",
+            "time": "2027-02-09 13:25"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional Pierre Elliott Trudeau",
+            "id": "YUL",
+            "time": "2027-02-09 16:36"
+          },
+          "duration": 191,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Economy",
+          "flight_number": "AC 1637",
+          "legroom": "76 cm",
+          "extensions": [
+            "Average legroom (76 cm)",
+            "Free Wi-Fi",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 456 kg"
+          ],
+          "plane_and_crew_by": "Air Canada Rouge"
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional Pierre Elliott Trudeau",
+            "id": "YUL",
+            "time": "2027-02-09 20:55"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+            "id": "GRU",
+            "time": "2027-02-10 09:00"
+          },
+          "duration": 605,
+          "airplane": "Boeing 787",
+          "airline": "Air Canada",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
+          "travel_class": "Economy",
+          "flight_number": "AC 96",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1255 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "outboundDuration": 1000,
+      "returnDuration": 1055,
+      "outboundLayovers": [
+        {
+          "duration": 160,
+          "name": "Aeroporto Internacional Pierre Elliott Trudeau",
+          "id": "YUL"
+        }
+      ],
+      "returnLayovers": [
+        {
+          "duration": 259,
+          "name": "Aeroporto Internacional Pierre Elliott Trudeau",
+          "id": "YUL"
+        }
+      ],
+      "bookingToken": "WyJDalJJVVRKbGVIZG1kVEkwU0dOQlR6Sm1hR2RDUnkwdExTMHRMUzB0Y0daaWJIQXhNRUZCUVVGQlIzTk5XWGhKUWxSQ1lXMUJFZ3RCUXpFMk16ZDhRVU01TmhvTENJR0dTaEFDR2dOQ1VrdzRISEQ2cUEwPSIsW1siR1JVIiwiMjAyNy0wMS0yNCIsIllVTCIsbnVsbCwiQUMiLCI5NyJdLFsiWVVMIiwiMjAyNy0wMS0yNSIsIk1DTyIsbnVsbCwiQUMiLCIxNjM0Il1dLFtbIk1DTyIsIjIwMjctMDItMDkiLCJZVUwiLG51bGwsIkFDIiwiMTYzNyJdLFsiWVVMIiwiMjAyNy0wMi0wOSIsIkdSVSIsbnVsbCwiQUMiLCI5NiJdXV0=",
+      "checkedAt": "2026-11-29T17:38:20.720074+00:00"
+    },
+    {
+      "routeId": "orlando-2027-teste",
+      "origin": "GRU",
+      "destination": "MCO",
+      "depart": "2027-01-24",
+      "returnDate": "2027-02-09",
       "priceTotal": 12213,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
@@ -79,158 +225,12 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-08 10:35"
+            "time": "2027-02-09 16:10"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional Pearson de Toronto",
             "id": "YYZ",
-            "time": "2027-02-08 13:27"
-          },
-          "duration": 172,
-          "airplane": "Airbus A321",
-          "airline": "Air Canada",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
-          "travel_class": "Economy",
-          "flight_number": "AC 1673",
-          "legroom": "76 cm",
-          "extensions": [
-            "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Stream media to your device",
-            "Carbon emissions estimate: 495 kg"
-          ],
-          "plane_and_crew_by": "Air Canada Rouge"
-        },
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional Pearson de Toronto",
-            "id": "YYZ",
-            "time": "2027-02-08 21:00"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
-            "id": "GRU",
-            "time": "2027-02-09 09:00"
-          },
-          "duration": 600,
-          "airplane": "Boeing 787",
-          "airline": "Air Canada",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
-          "travel_class": "Economy",
-          "flight_number": "AC 90",
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "Wi-Fi for a fee",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1262 kg"
-          ],
-          "overnight": true
-        }
-      ],
-      "outboundDuration": 1000,
-      "returnDuration": 1225,
-      "outboundLayovers": [
-        {
-          "duration": 160,
-          "name": "Aeroporto Internacional Pierre Elliott Trudeau",
-          "id": "YUL"
-        }
-      ],
-      "returnLayovers": [
-        {
-          "duration": 453,
-          "name": "Aeroporto Internacional Pearson de Toronto",
-          "id": "YYZ"
-        }
-      ],
-      "bookingToken": "WyJDalJJVkhJNE4xQnRZbTlrTXpSQlVHTjFibmRDUnkwdExTMHRMVzlyYW1ZeU5TMXVNa0ZCUVVGQlIzTk1hR3h6VGsxTU5VdEJFZ3RCUXpFMk56TjhRVU01TUJvTENMVEZTaEFDR2dOQ1VrdzRISEN1dEEwPSIsW1siR1JVIiwiMjAyNy0wMS0yNCIsIllVTCIsbnVsbCwiQUMiLCI5NyJdLFsiWVVMIiwiMjAyNy0wMS0yNSIsIk1DTyIsbnVsbCwiQUMiLCIxNjM0Il1dLFtbIk1DTyIsIjIwMjctMDItMDgiLCJZWVoiLG51bGwsIkFDIiwiMTY3MyJdLFsiWVlaIiwiMjAyNy0wMi0wOCIsIkdSVSIsbnVsbCwiQUMiLCI5MCJdXV0=",
-      "checkedAt": "2026-11-29T01:56:38.246631+00:00"
-    },
-    {
-      "routeId": "orlando-2027-teste",
-      "origin": "GRU",
-      "destination": "MCO",
-      "depart": "2027-01-24",
-      "returnDate": "2027-02-08",
-      "priceTotal": 13050,
-      "currency": "BRL",
-      "source": "SerpApi / Google Flights",
-      "priceType": "roundtrip_selection",
-      "roundTripConfirmed": true,
-      "passengers": {
-        "adults": 2,
-        "children": 1
-      },
-      "outboundFlights": [
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
-            "id": "GRU",
-            "time": "2027-01-24 21:45"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional Pierre Elliott Trudeau",
-            "id": "YUL",
-            "time": "2027-01-25 06:10"
-          },
-          "duration": 625,
-          "airplane": "Boeing 787",
-          "airline": "Air Canada",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
-          "travel_class": "Economy",
-          "flight_number": "AC 97",
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "Wi-Fi for a fee",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1255 kg"
-          ],
-          "overnight": true
-        },
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional Pierre Elliott Trudeau",
-            "id": "YUL",
-            "time": "2027-01-25 08:50"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de Orlando",
-            "id": "MCO",
-            "time": "2027-01-25 12:25"
-          },
-          "duration": 215,
-          "airplane": "Boeing 737MAX 8 Passenger",
-          "airline": "Air Canada",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AC.png",
-          "travel_class": "Economy",
-          "flight_number": "AC 1634",
-          "legroom": "76 cm",
-          "extensions": [
-            "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 442 kg"
-          ],
-          "plane_and_crew_by": "Air Canada Rouge"
-        }
-      ],
-      "returnFlights": [
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de Orlando",
-            "id": "MCO",
-            "time": "2027-02-08 16:10"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional Pearson de Toronto",
-            "id": "YYZ",
-            "time": "2027-02-08 19:05"
+            "time": "2027-02-09 19:05"
           },
           "duration": 175,
           "airplane": "Airbus A321",
@@ -253,12 +253,12 @@
           "departure_airport": {
             "name": "Aeroporto Internacional Pearson de Toronto",
             "id": "YYZ",
-            "time": "2027-02-08 21:00"
+            "time": "2027-02-09 22:35"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-09 09:00"
+            "time": "2027-02-10 10:35"
           },
           "duration": 600,
           "airplane": "Boeing 787",
@@ -278,7 +278,7 @@
         }
       ],
       "outboundDuration": 1000,
-      "returnDuration": 890,
+      "returnDuration": 985,
       "outboundLayovers": [
         {
           "duration": 160,
@@ -288,20 +288,20 @@
       ],
       "returnLayovers": [
         {
-          "duration": 115,
+          "duration": 210,
           "name": "Aeroporto Internacional Pearson de Toronto",
           "id": "YYZ"
         }
       ],
-      "bookingToken": "WyJDalJJVkhJNE4xQnRZbTlrTXpSQlVHTjFibmRDUnkwdExTMHRMVzlyYW1ZeU5TMXVNa0ZCUVVGQlIzTk1hR3h6VGsxTU5VdEJFZ3RCUXpFMk56ZDhRVU01TUJvTENLalRUeEFDR2dOQ1VrdzRISEQrcVE0PSIsW1siR1JVIiwiMjAyNy0wMS0yNCIsIllVTCIsbnVsbCwiQUMiLCI5NyJdLFsiWVVMIiwiMjAyNy0wMS0yNSIsIk1DTyIsbnVsbCwiQUMiLCIxNjM0Il1dLFtbIk1DTyIsIjIwMjctMDItMDgiLCJZWVoiLG51bGwsIkFDIiwiMTY3NyJdLFsiWVlaIiwiMjAyNy0wMi0wOCIsIkdSVSIsbnVsbCwiQUMiLCI5MCJdXV0=",
-      "checkedAt": "2026-11-29T01:56:38.246631+00:00"
+      "bookingToken": "WyJDalJJVVRKbGVIZG1kVEkwU0dOQlR6Sm1hR2RDUnkwdExTMHRMUzB0Y0daaWJIQXhNRUZCUVVGQlIzTk5XWGhKUWxSQ1lXMUJFZ3RCUXpFMk56ZDhRVU01TUJvTENMVEZTaEFDR2dOQ1VrdzRISEN1dEEwPSIsW1siR1JVIiwiMjAyNy0wMS0yNCIsIllVTCIsbnVsbCwiQUMiLCI5NyJdLFsiWVVMIiwiMjAyNy0wMS0yNSIsIk1DTyIsbnVsbCwiQUMiLCIxNjM0Il1dLFtbIk1DTyIsIjIwMjctMDItMDkiLCJZWVoiLG51bGwsIkFDIiwiMTY3NyJdLFsiWVlaIiwiMjAyNy0wMi0wOSIsIkdSVSIsbnVsbCwiQUMiLCI5MCJdXV0=",
+      "checkedAt": "2026-11-29T17:38:20.720074+00:00"
     },
     {
       "routeId": "orlando-2027-teste",
       "origin": "GRU",
       "destination": "MCO",
       "depart": "2027-01-24",
-      "returnDate": "2027-02-08",
+      "returnDate": "2027-02-09",
       "priceTotal": 38754,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
@@ -372,37 +372,36 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-08 14:26"
+            "time": "2027-02-09 14:26"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional Tocumen",
             "id": "PTY",
-            "time": "2027-02-08 17:53"
+            "time": "2027-02-09 17:53"
           },
           "duration": 207,
-          "airplane": "Boeing 737MAX 8 Passenger",
+          "airplane": "Boeing 737",
           "airline": "COPA",
           "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
           "flight_number": "CM 868",
-          "legroom": "76 cm",
+          "legroom": "79 cm",
           "extensions": [
-            "Average legroom (76 cm)",
+            "Average legroom (79 cm)",
             "In-seat USB outlet",
-            "Stream media to your device",
-            "Carbon emissions estimate: 472 kg"
+            "Carbon emissions estimate: 556 kg"
           ]
         },
         {
           "departure_airport": {
             "name": "Aeroporto Internacional Tocumen",
             "id": "PTY",
-            "time": "2027-02-08 18:37"
+            "time": "2027-02-09 18:37"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-09 03:35"
+            "time": "2027-02-10 03:35"
           },
           "duration": 418,
           "airplane": "Boeing 737MAX 9 Passenger",
@@ -415,7 +414,7 @@
             "Average legroom (76 cm)",
             "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 1089 kg"
+            "Carbon emissions estimate: 1052 kg"
           ],
           "overnight": true
         }
@@ -436,8 +435,8 @@
           "id": "PTY"
         }
       ],
-      "bookingToken": "WyJDalJJVkhJNE4xQnRZbTlrTXpSQlVHTjFibmRDUnkwdExTMHRMVzlyYW1ZeU5TMXVNa0ZCUVVGQlIzTk1hR3h6VGsxTU5VdEJFZ3REVFRnMk9IeERUVGd4TUJvTUNQbkQ3QUVRQWhvRFFsSk1PQnh3bWNZcSIsW1siR1JVIiwiMjAyNy0wMS0yNCIsIllVTCIsbnVsbCwiQUMiLCI5NyJdLFsiWVVMIiwiMjAyNy0wMS0yNSIsIk1DTyIsbnVsbCwiQUMiLCIxNjM0Il1dLFtbIk1DTyIsIjIwMjctMDItMDgiLCJQVFkiLG51bGwsIkNNIiwiODY4Il0sWyJQVFkiLCIyMDI3LTAyLTA4IiwiR1JVIixudWxsLCJDTSIsIjgxMCJdXV0=",
-      "checkedAt": "2026-11-29T01:56:38.246631+00:00"
+      "bookingToken": "WyJDalJJVVRKbGVIZG1kVEkwU0dOQlR6Sm1hR2RDUnkwdExTMHRMUzB0Y0daaWJIQXhNRUZCUVVGQlIzTk5XWGhKUWxSQ1lXMUJFZ3REVFRnMk9IeERUVGd4TUJvTUNQbkQ3QUVRQWhvRFFsSk1PQnh3bWNZcSIsW1siR1JVIiwiMjAyNy0wMS0yNCIsIllVTCIsbnVsbCwiQUMiLCI5NyJdLFsiWVVMIiwiMjAyNy0wMS0yNSIsIk1DTyIsbnVsbCwiQUMiLCIxNjM0Il1dLFtbIk1DTyIsIjIwMjctMDItMDkiLCJQVFkiLG51bGwsIkNNIiwiODY4Il0sWyJQVFkiLCIyMDI3LTAyLTA5IiwiR1JVIixudWxsLCJDTSIsIjgxMCJdXV0=",
+      "checkedAt": "2026-11-29T17:38:20.720074+00:00"
     }
   ],
   "errors": [],
@@ -447,7 +446,7 @@
     "origin": "GRU",
     "destination": "MCO",
     "depart": "2027-01-24",
-    "returnDate": "2027-02-08",
+    "returnDate": "2027-02-09",
     "adults": 2,
     "children": 1
   }
