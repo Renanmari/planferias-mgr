@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:44:36.210449+00:00",
+  "updated_at": "2026-12-17T15:43:46.913674+00:00",
   "source": "SerpApi / Google Flights",
   "status": "completed",
   "offers": [
@@ -8,8 +8,8 @@
       "origin": "GRU",
       "destination": "MCO",
       "depart": "2027-01-24",
-      "returnDate": "2027-02-08",
-      "priceTotal": 17488,
+      "returnDate": "2027-02-09",
+      "priceTotal": 20527,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
       "priceType": "roundtrip_selection",
@@ -23,30 +23,54 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-01-24 08:45"
+            "time": "2027-01-24 23:15"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Miami",
+            "id": "MIA",
+            "time": "2027-01-25 05:45"
+          },
+          "duration": 510,
+          "airplane": "Boeing 777",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "travel_class": "Economy",
+          "flight_number": "AA 930",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1445 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de Miami",
+            "id": "MIA",
+            "time": "2027-01-25 09:52"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-01-24 15:40"
+            "time": "2027-01-25 11:06"
           },
-          "duration": 535,
-          "airplane": "Boeing 787",
-          "airline": "LATAM",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "duration": 74,
+          "airplane": "Boeing 737",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
           "travel_class": "Economy",
-          "flight_number": "LA 8126",
-          "ticket_also_sold_by": [
-            "Delta"
-          ],
-          "legroom": "79 cm",
+          "flight_number": "AA 2468",
+          "legroom": "76 cm",
           "extensions": [
-            "Average legroom (79 cm)",
+            "Average legroom (76 cm)",
+            "Free Wi-Fi",
             "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1329 kg"
-          ],
-          "plane_and_crew_by": "Latam Airlines Brasil"
+            "Stream media to your device",
+            "Carbon emissions estimate: 186 kg"
+          ]
         }
       ],
       "returnFlights": [
@@ -54,112 +78,83 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-08 11:45"
+            "time": "2027-02-09 16:26"
           },
           "arrival_airport": {
-            "name": "Aeroporto Internacional de Atlanta Hartsfield-Jackson",
-            "id": "ATL",
-            "time": "2027-02-08 13:25"
+            "name": "Aeroporto Internacional de Dallas/Fort Worth",
+            "id": "DFW",
+            "time": "2027-02-09 18:42"
           },
-          "duration": 100,
+          "duration": 196,
           "airplane": "Airbus A321",
-          "airline": "Delta",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
           "travel_class": "Economy",
-          "flight_number": "DL 403",
-          "legroom": "79 cm",
+          "flight_number": "AA 1443",
+          "legroom": "76 cm",
           "extensions": [
-            "Average legroom (79 cm)",
+            "Average legroom (76 cm)",
             "Free Wi-Fi",
             "In-seat power & USB outlets",
-            "Live TV",
-            "Carbon emissions estimate: 283 kg"
+            "Stream media to your device",
+            "Carbon emissions estimate: 576 kg"
           ]
         },
         {
           "departure_airport": {
-            "name": "Aeroporto Internacional de Atlanta Hartsfield-Jackson",
-            "id": "ATL",
-            "time": "2027-02-08 15:06"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-02-08 17:16"
-          },
-          "duration": 130,
-          "airplane": "Airbus A321",
-          "airline": "Delta",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
-          "travel_class": "Economy",
-          "flight_number": "DL 1386",
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Live TV",
-            "Carbon emissions estimate: 360 kg"
-          ],
-          "often_delayed_by_over_30_min": true
-        },
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-02-08 19:10"
+            "name": "Aeroporto Internacional de Dallas/Fort Worth",
+            "id": "DFW",
+            "time": "2027-02-09 19:30"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-09 05:40"
+            "time": "2027-02-10 08:35"
           },
-          "duration": 510,
-          "airplane": "Boeing 777",
-          "airline": "LATAM",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "duration": 605,
+          "airplane": "Boeing 787",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
           "travel_class": "Economy",
-          "flight_number": "LA 8191",
-          "ticket_also_sold_by": [
-            "Delta"
-          ],
+          "flight_number": "AA 963",
           "legroom": "79 cm",
           "extensions": [
             "Average legroom (79 cm)",
+            "Wi-Fi for a fee",
             "In-seat power & USB outlets",
             "On-demand video",
-            "Carbon emissions estimate: 1400 kg"
+            "Carbon emissions estimate: 1538 kg"
           ],
           "overnight": true,
-          "often_delayed_by_over_30_min": true,
-          "plane_and_crew_by": "Latam Airlines Brasil"
+          "often_delayed_by_over_30_min": true
         }
       ],
-      "outboundDuration": 535,
-      "returnDuration": 955,
-      "outboundLayovers": [],
-      "returnLayovers": [
+      "outboundDuration": 831,
+      "returnDuration": 849,
+      "outboundLayovers": [
         {
-          "duration": 101,
-          "name": "Aeroporto Internacional de Atlanta Hartsfield-Jackson",
-          "id": "ATL"
-        },
-        {
-          "duration": 114,
+          "duration": 247,
           "name": "Aeroporto Internacional de Miami",
           "id": "MIA"
         }
       ],
-      "bookingToken": "WyJDalJJWDFGeldERmlNbHBhV0c5QlFYYzVRVUZDUnkwdExTMHRMUzB0ZDJaaVptWXhOVUZCUVVGQlIzTnFVSEZSU25GbmFVdEJFaE5FVERRd00zeEVUREV6T0RaOFRFRTRNVGt4R2dzSXNONXFFQUlhQTBKU1REZ2NjSVRERWc9PSIsW1siR1JVIiwiMjAyNy0wMS0yNCIsIk1DTyIsbnVsbCwiTEEiLCI4MTI2Il1dLFtbIk1DTyIsIjIwMjctMDItMDgiLCJBVEwiLG51bGwsIkRMIiwiNDAzIl0sWyJBVEwiLCIyMDI3LTAyLTA4IiwiTUlBIixudWxsLCJETCIsIjEzODYiXSxbIk1JQSIsIjIwMjctMDItMDgiLCJHUlUiLG51bGwsIkxBIiwiODE5MSJdXV0=",
-      "checkedAt": "2026-12-17T01:44:36.210449+00:00"
+      "returnLayovers": [
+        {
+          "duration": 48,
+          "name": "Aeroporto Internacional de Dallas/Fort Worth",
+          "id": "DFW"
+        }
+      ],
+      "bookingToken": "WyJDalJJVW1OTVRsWnNaRkl0ZDI5QlJtWnZYMmRDUnkwdExTMHRMUzB0TFhaMFluSXhPVUZCUVVGQlIzTnJRVEF3UTBZMFZFZEJFZ3hCUVRFME5ETjhRVUU1TmpNYUN3ajdvMzBRQWhvRFFsSk1PQnh3aHZNViIsW1siR1JVIiwiMjAyNy0wMS0yNCIsIk1JQSIsbnVsbCwiQUEiLCI5MzAiXSxbIk1JQSIsIjIwMjctMDEtMjUiLCJNQ08iLG51bGwsIkFBIiwiMjQ2OCJdXSxbWyJNQ08iLCIyMDI3LTAyLTA5IiwiREZXIixudWxsLCJBQSIsIjE0NDMiXSxbIkRGVyIsIjIwMjctMDItMDkiLCJHUlUiLG51bGwsIkFBIiwiOTYzIl1dXQ==",
+      "checkedAt": "2026-12-17T15:43:46.913674+00:00"
     },
     {
       "routeId": "orlando-2027-teste",
       "origin": "GRU",
       "destination": "MCO",
       "depart": "2027-01-24",
-      "returnDate": "2027-02-08",
-      "priceTotal": 21221,
+      "returnDate": "2027-02-09",
+      "priceTotal": 22396,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
       "priceType": "roundtrip_selection",
@@ -173,30 +168,54 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-01-24 08:45"
+            "time": "2027-01-24 23:15"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Miami",
+            "id": "MIA",
+            "time": "2027-01-25 05:45"
+          },
+          "duration": 510,
+          "airplane": "Boeing 777",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "travel_class": "Economy",
+          "flight_number": "AA 930",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1445 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de Miami",
+            "id": "MIA",
+            "time": "2027-01-25 09:52"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-01-24 15:40"
+            "time": "2027-01-25 11:06"
           },
-          "duration": 535,
-          "airplane": "Boeing 787",
-          "airline": "LATAM",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "duration": 74,
+          "airplane": "Boeing 737",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
           "travel_class": "Economy",
-          "flight_number": "LA 8126",
-          "ticket_also_sold_by": [
-            "Delta"
-          ],
-          "legroom": "79 cm",
+          "flight_number": "AA 2468",
+          "legroom": "76 cm",
           "extensions": [
-            "Average legroom (79 cm)",
+            "Average legroom (76 cm)",
+            "Free Wi-Fi",
             "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1329 kg"
-          ],
-          "plane_and_crew_by": "Latam Airlines Brasil"
+            "Stream media to your device",
+            "Carbon emissions estimate: 186 kg"
+          ]
         }
       ],
       "returnFlights": [
@@ -204,82 +223,82 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-08 19:45"
+            "time": "2027-02-09 11:56"
           },
           "arrival_airport": {
-            "name": "Aeroporto Internacional de Atlanta Hartsfield-Jackson",
-            "id": "ATL",
-            "time": "2027-02-08 21:29"
+            "name": "Aeroporto Internacional de Miami",
+            "id": "MIA",
+            "time": "2027-02-09 13:10"
           },
-          "duration": 104,
-          "airplane": "Airbus A321",
-          "airline": "Delta",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+          "duration": 74,
+          "airplane": "Boeing 737",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
           "travel_class": "Economy",
-          "flight_number": "DL 1497",
-          "ticket_also_sold_by": [
-            "LATAM"
-          ],
-          "legroom": "79 cm",
+          "flight_number": "AA 2468",
+          "legroom": "76 cm",
           "extensions": [
-            "Average legroom (79 cm)",
+            "Average legroom (76 cm)",
             "Free Wi-Fi",
             "In-seat power & USB outlets",
-            "Live TV",
-            "Carbon emissions estimate: 283 kg"
+            "Stream media to your device",
+            "Carbon emissions estimate: 194 kg"
           ]
         },
         {
           "departure_airport": {
-            "name": "Aeroporto Internacional de Atlanta Hartsfield-Jackson",
-            "id": "ATL",
-            "time": "2027-02-08 22:15"
+            "name": "Aeroporto Internacional de Miami",
+            "id": "MIA",
+            "time": "2027-02-09 19:45"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-09 09:35"
+            "time": "2027-02-10 06:20"
           },
-          "duration": 560,
-          "airplane": "Airbus A330-900neo",
-          "airline": "Delta",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+          "duration": 515,
+          "airplane": "Boeing 777",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
           "travel_class": "Economy",
-          "flight_number": "DL 269",
-          "ticket_also_sold_by": [
-            "LATAM"
-          ],
+          "flight_number": "AA 929",
           "legroom": "79 cm",
           "extensions": [
             "Average legroom (79 cm)",
-            "Free Wi-Fi",
+            "Wi-Fi for a fee",
             "In-seat power & USB outlets",
             "On-demand video",
-            "Carbon emissions estimate: 1922 kg"
+            "Carbon emissions estimate: 1555 kg"
           ],
           "overnight": true
         }
       ],
-      "outboundDuration": 535,
-      "returnDuration": 710,
-      "outboundLayovers": [],
-      "returnLayovers": [
+      "outboundDuration": 831,
+      "returnDuration": 984,
+      "outboundLayovers": [
         {
-          "duration": 46,
-          "name": "Aeroporto Internacional de Atlanta Hartsfield-Jackson",
-          "id": "ATL"
+          "duration": 247,
+          "name": "Aeroporto Internacional de Miami",
+          "id": "MIA"
         }
       ],
-      "bookingToken": "WyJDalJJWDFGeldERmlNbHBhV0c5QlFYYzVRVUZDUnkwdExTMHRMUzB0ZDJaaVptWXhOVUZCUVVGQlIzTnFVSEZSU25GbmFVdEJFZzVFVERFME9UZDhSRXd5Tmprak1Sb01DTERDZ1FFUUFob0RRbEpNT0J4d2pMMFciLFtbIkdSVSIsIjIwMjctMDEtMjQiLCJNQ08iLG51bGwsIkxBIiwiODEyNiJdXSxbWyJNQ08iLCIyMDI3LTAyLTA4IiwiQVRMIixudWxsLCJETCIsIjE0OTciXSxbIkFUTCIsIjIwMjctMDItMDgiLCJHUlUiLG51bGwsIkRMIiwiMjY5Il1dXQ==",
-      "checkedAt": "2026-12-17T01:44:36.210449+00:00"
+      "returnLayovers": [
+        {
+          "duration": 395,
+          "name": "Aeroporto Internacional de Miami",
+          "id": "MIA"
+        }
+      ],
+      "bookingToken": "WyJDalJJVW1OTVRsWnNaRkl0ZDI5QlJtWnZYMmRDUnkwdExTMHRMUzB0TFhaMFluSXhPVUZCUVVGQlIzTnJRVEF3UTBZMFZFZEJFZ3hCUVRJME5qaDhRVUU1TWprYURBaWgySWdCRUFJYUEwSlNURGdjY0tmeUZ3PT0iLFtbIkdSVSIsIjIwMjctMDEtMjQiLCJNSUEiLG51bGwsIkFBIiwiOTMwIl0sWyJNSUEiLCIyMDI3LTAxLTI1IiwiTUNPIixudWxsLCJBQSIsIjI0NjgiXV0sW1siTUNPIiwiMjAyNy0wMi0wOSIsIk1JQSIsbnVsbCwiQUEiLCIyNDY4Il0sWyJNSUEiLCIyMDI3LTAyLTA5IiwiR1JVIixudWxsLCJBQSIsIjkyOSJdXV0=",
+      "checkedAt": "2026-12-17T15:43:46.913674+00:00"
     },
     {
       "routeId": "orlando-2027-teste",
       "origin": "GRU",
       "destination": "MCO",
       "depart": "2027-01-24",
-      "returnDate": "2027-02-08",
-      "priceTotal": 22696,
+      "returnDate": "2027-02-09",
+      "priceTotal": 23780,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
       "priceType": "roundtrip_selection",
@@ -293,30 +312,54 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-01-24 08:45"
+            "time": "2027-01-24 23:15"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Miami",
+            "id": "MIA",
+            "time": "2027-01-25 05:45"
+          },
+          "duration": 510,
+          "airplane": "Boeing 777",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "travel_class": "Economy",
+          "flight_number": "AA 930",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1445 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de Miami",
+            "id": "MIA",
+            "time": "2027-01-25 09:52"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-01-24 15:40"
+            "time": "2027-01-25 11:06"
           },
-          "duration": 535,
-          "airplane": "Boeing 787",
-          "airline": "LATAM",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
+          "duration": 74,
+          "airplane": "Boeing 737",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
           "travel_class": "Economy",
-          "flight_number": "LA 8126",
-          "ticket_also_sold_by": [
-            "Delta"
-          ],
-          "legroom": "79 cm",
+          "flight_number": "AA 2468",
+          "legroom": "76 cm",
           "extensions": [
-            "Average legroom (79 cm)",
+            "Average legroom (76 cm)",
+            "Free Wi-Fi",
             "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1329 kg"
-          ],
-          "plane_and_crew_by": "Latam Airlines Brasil"
+            "Stream media to your device",
+            "Carbon emissions estimate: 186 kg"
+          ]
         }
       ],
       "returnFlights": [
@@ -324,244 +367,75 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-08 14:45"
+            "time": "2027-02-09 18:40"
           },
           "arrival_airport": {
-            "name": "Aeroporto Internacional de Atlanta Hartsfield-Jackson",
-            "id": "ATL",
-            "time": "2027-02-08 16:25"
+            "name": "Aeroporto Internacional de Miami",
+            "id": "MIA",
+            "time": "2027-02-09 20:02"
           },
-          "duration": 100,
-          "airplane": "Airbus A321",
-          "airline": "Delta",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+          "duration": 82,
+          "airplane": "Airbus A319",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
           "travel_class": "Economy",
-          "flight_number": "DL 1030",
-          "ticket_also_sold_by": [
-            "LATAM"
-          ],
-          "legroom": "79 cm",
+          "flight_number": "AA 2872",
+          "legroom": "76 cm",
           "extensions": [
-            "Average legroom (79 cm)",
+            "Average legroom (76 cm)",
             "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Live TV",
-            "Carbon emissions estimate: 283 kg"
+            "In-seat power outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 234 kg"
           ]
         },
         {
           "departure_airport": {
-            "name": "Aeroporto Internacional de Atlanta Hartsfield-Jackson",
-            "id": "ATL",
-            "time": "2027-02-08 18:15"
+            "name": "Aeroporto Internacional de Miami",
+            "id": "MIA",
+            "time": "2027-02-09 21:00"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-09 05:40"
+            "time": "2027-02-10 07:35"
           },
-          "duration": 565,
-          "airplane": "Airbus A330",
-          "airline": "Delta",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+          "duration": 515,
+          "airplane": "Boeing 777",
+          "airline": "American",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
           "travel_class": "Economy",
-          "flight_number": "DL 105",
-          "ticket_also_sold_by": [
-            "LATAM"
-          ],
+          "flight_number": "AA 995",
           "legroom": "79 cm",
           "extensions": [
             "Average legroom (79 cm)",
-            "Free Wi-Fi",
+            "Wi-Fi for a fee",
             "In-seat power & USB outlets",
             "On-demand video",
-            "Carbon emissions estimate: 1777 kg"
+            "Carbon emissions estimate: 1519 kg"
           ],
-          "overnight": true
+          "overnight": true,
+          "often_delayed_by_over_30_min": true
         }
       ],
-      "outboundDuration": 535,
-      "returnDuration": 775,
-      "outboundLayovers": [],
+      "outboundDuration": 831,
+      "returnDuration": 655,
+      "outboundLayovers": [
+        {
+          "duration": 247,
+          "name": "Aeroporto Internacional de Miami",
+          "id": "MIA"
+        }
+      ],
       "returnLayovers": [
         {
-          "duration": 110,
-          "name": "Aeroporto Internacional de Atlanta Hartsfield-Jackson",
-          "id": "ATL"
+          "duration": 58,
+          "name": "Aeroporto Internacional de Miami",
+          "id": "MIA"
         }
       ],
-      "bookingToken": "WyJDalJJWDFGeldERmlNbHBhV0c5QlFYYzVRVUZDUnkwdExTMHRMUzB0ZDJaaVptWXhOVUZCUVVGQlIzTnFVSEZSU25GbmFVdEJFZzVFVERFd016QjhSRXd4TURVak1ob01DSnpEaWdFUUFob0RRbEpNT0J4d2xZVVkiLFtbIkdSVSIsIjIwMjctMDEtMjQiLCJNQ08iLG51bGwsIkxBIiwiODEyNiJdXSxbWyJNQ08iLCIyMDI3LTAyLTA4IiwiQVRMIixudWxsLCJETCIsIjEwMzAiXSxbIkFUTCIsIjIwMjctMDItMDgiLCJHUlUiLG51bGwsIkRMIiwiMTA1Il1dXQ==",
-      "checkedAt": "2026-12-17T01:44:36.210449+00:00"
-    },
-    {
-      "routeId": "orlando-2027-teste",
-      "origin": "GRU",
-      "destination": "MCO",
-      "depart": "2027-01-24",
-      "returnDate": "2027-02-08",
-      "priceTotal": 24780,
-      "currency": "BRL",
-      "source": "SerpApi / Google Flights",
-      "priceType": "roundtrip_selection",
-      "roundTripConfirmed": true,
-      "passengers": {
-        "adults": 2,
-        "children": 1
-      },
-      "outboundFlights": [
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
-            "id": "GRU",
-            "time": "2027-01-24 08:45"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de Orlando",
-            "id": "MCO",
-            "time": "2027-01-24 15:40"
-          },
-          "duration": 535,
-          "airplane": "Boeing 787",
-          "airline": "LATAM",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
-          "travel_class": "Economy",
-          "flight_number": "LA 8126",
-          "ticket_also_sold_by": [
-            "Delta"
-          ],
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1329 kg"
-          ],
-          "plane_and_crew_by": "Latam Airlines Brasil"
-        }
-      ],
-      "returnFlights": [
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de Orlando",
-            "id": "MCO",
-            "time": "2027-02-08 22:00"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
-            "id": "GRU",
-            "time": "2027-02-09 08:50"
-          },
-          "duration": 530,
-          "airplane": "Boeing 787",
-          "airline": "LATAM",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
-          "travel_class": "Economy",
-          "flight_number": "LA 8187",
-          "ticket_also_sold_by": [
-            "Delta"
-          ],
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1315 kg"
-          ],
-          "overnight": true,
-          "plane_and_crew_by": "Latam Airlines Brasil"
-        }
-      ],
-      "outboundDuration": 535,
-      "returnDuration": 530,
-      "outboundLayovers": [],
-      "returnLayovers": [],
-      "bookingToken": "WyJDalJJWDFGeldERmlNbHBhV0c5QlFYYzVRVUZDUnkwdExTMHRMUzB0ZDJaaVptWXhOVUZCUVVGQlIzTnFVSEZSU25GbmFVdEJFZ2hNUVRneE9EY2pNUm9NQ09LZWx3RVFBaG9EUWxKTU9CeHd6cDhhIixbWyJHUlUiLCIyMDI3LTAxLTI0IiwiTUNPIixudWxsLCJMQSIsIjgxMjYiXV0sW1siTUNPIiwiMjAyNy0wMi0wOCIsIkdSVSIsbnVsbCwiTEEiLCI4MTg3Il1dXQ==",
-      "checkedAt": "2026-12-17T01:44:36.210449+00:00"
-    },
-    {
-      "routeId": "orlando-2027-teste",
-      "origin": "GRU",
-      "destination": "MCO",
-      "depart": "2027-01-24",
-      "returnDate": "2027-02-08",
-      "priceTotal": 33807,
-      "currency": "BRL",
-      "source": "SerpApi / Google Flights",
-      "priceType": "roundtrip_selection",
-      "roundTripConfirmed": true,
-      "passengers": {
-        "adults": 2,
-        "children": 1
-      },
-      "outboundFlights": [
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
-            "id": "GRU",
-            "time": "2027-01-24 08:45"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de Orlando",
-            "id": "MCO",
-            "time": "2027-01-24 15:40"
-          },
-          "duration": 535,
-          "airplane": "Boeing 787",
-          "airline": "LATAM",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
-          "travel_class": "Economy",
-          "flight_number": "LA 8126",
-          "ticket_also_sold_by": [
-            "Delta"
-          ],
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1329 kg"
-          ],
-          "plane_and_crew_by": "Latam Airlines Brasil"
-        }
-      ],
-      "returnFlights": [
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de Orlando",
-            "id": "MCO",
-            "time": "2027-02-08 18:20"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
-            "id": "GRU",
-            "time": "2027-02-09 05:00"
-          },
-          "duration": 520,
-          "airplane": "Boeing 787",
-          "airline": "LATAM",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/LA.png",
-          "travel_class": "Economy",
-          "flight_number": "LA 8127",
-          "ticket_also_sold_by": [
-            "Delta"
-          ],
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1315 kg"
-          ],
-          "overnight": true,
-          "plane_and_crew_by": "Latam Airlines Brasil"
-        }
-      ],
-      "outboundDuration": 535,
-      "returnDuration": 520,
-      "outboundLayovers": [],
-      "returnLayovers": [],
-      "bookingToken": "WyJDalJJWDFGeldERmlNbHBhV0c5QlFYYzVRVUZDUnkwdExTMHRMUzB0ZDJaaVptWXhOVUZCUVVGQlIzTnFVSEZSU25GbmFVdEJFZ2hNUVRneE1qY2pNUm9NQ0xXcnpnRVFBaG9EUWxKTU9CeHd5T2NqIixbWyJHUlUiLCIyMDI3LTAxLTI0IiwiTUNPIixudWxsLCJMQSIsIjgxMjYiXV0sW1siTUNPIiwiMjAyNy0wMi0wOCIsIkdSVSIsbnVsbCwiTEEiLCI4MTI3Il1dXQ==",
-      "checkedAt": "2026-12-17T01:44:36.210449+00:00"
+      "bookingToken": "WyJDalJJVW1OTVRsWnNaRkl0ZDI5QlJtWnZYMmRDUnkwdExTMHRMUzB0TFhaMFluSXhPVUZCUVVGQlIzTnJRVEF3UTBZMFZFZEJFZ3hCUVRJNE56SjhRVUU1T1RVYURBajhrWkVCRUFJYUEwSlNURGdjY0xHdkdRPT0iLFtbIkdSVSIsIjIwMjctMDEtMjQiLCJNSUEiLG51bGwsIkFBIiwiOTMwIl0sWyJNSUEiLCIyMDI3LTAxLTI1IiwiTUNPIixudWxsLCJBQSIsIjI0NjgiXV0sW1siTUNPIiwiMjAyNy0wMi0wOSIsIk1JQSIsbnVsbCwiQUEiLCIyODcyIl0sWyJNSUEiLCIyMDI3LTAyLTA5IiwiR1JVIixudWxsLCJBQSIsIjk5NSJdXV0=",
+      "checkedAt": "2026-12-17T15:43:46.913674+00:00"
     }
   ],
   "errors": [],
@@ -571,7 +445,7 @@
     "origin": "GRU",
     "destination": "MCO",
     "depart": "2027-01-24",
-    "returnDate": "2027-02-08",
+    "returnDate": "2027-02-09",
     "adults": 2,
     "children": 1
   }
