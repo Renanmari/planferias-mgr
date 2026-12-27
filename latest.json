@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:37:27.080707+00:00",
+  "updated_at": "2026-12-27T00:31:37.935052+00:00",
   "source": "SerpApi / Google Flights",
   "status": "completed",
   "offers": [
@@ -7,9 +7,9 @@
       "routeId": "orlando-2027-teste",
       "origin": "GRU",
       "destination": "MCO",
-      "depart": "2027-01-22",
-      "returnDate": "2027-02-09",
-      "priceTotal": 11173,
+      "depart": "2027-01-23",
+      "returnDate": "2027-02-07",
+      "priceTotal": 14475,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
       "priceType": "roundtrip_selection",
@@ -23,51 +23,50 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-01-22 02:25"
+            "time": "2027-01-23 03:10"
           },
           "arrival_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-01-22 06:25"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 08:00"
           },
-          "duration": 360,
-          "airplane": "Airbus A320neo",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 160",
-          "legroom": "71 cm",
+          "flight_number": "CM 702",
+          "legroom": "76 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (76 cm)",
             "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 986 kg"
+            "Carbon emissions estimate: 1223 kg"
           ],
           "overnight": true
         },
         {
           "departure_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-01-22 10:10"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 09:30"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-01-22 14:25"
+            "time": "2027-01-23 13:01"
           },
-          "duration": 255,
-          "airplane": "Airbus A320",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 211,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 216",
-          "legroom": "71 cm",
+          "flight_number": "CM 559",
+          "legroom": "79 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (79 cm)",
             "In-seat USB outlet",
-            "Stream media to your device",
-            "Carbon emissions estimate: 739 kg"
+            "Carbon emissions estimate: 620 kg"
           ]
         }
       ],
@@ -76,80 +75,79 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-09 22:10"
+            "time": "2027-02-07 14:26"
           },
           "arrival_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-02-10 02:15"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 17:53"
           },
-          "duration": 245,
-          "airplane": "Airbus A320",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 207,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 119",
-          "legroom": "71 cm",
+          "flight_number": "CM 868",
+          "legroom": "79 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (79 cm)",
             "In-seat USB outlet",
-            "Stream media to your device",
-            "Carbon emissions estimate: 765 kg"
-          ],
-          "overnight": true
+            "Carbon emissions estimate: 658 kg"
+          ]
         },
         {
           "departure_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-02-10 14:35"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 18:47"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-10 22:55"
+            "time": "2027-02-08 03:45"
           },
-          "duration": 380,
-          "airplane": "Airbus A320neo",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 418,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 249",
-          "legroom": "71 cm",
+          "flight_number": "CM 743",
+          "legroom": "76 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (76 cm)",
             "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 947 kg"
-          ]
+            "Carbon emissions estimate: 1211 kg"
+          ],
+          "overnight": true
         }
       ],
-      "outboundDuration": 840,
-      "returnDuration": 1365,
+      "outboundDuration": 711,
+      "returnDuration": 679,
       "outboundLayovers": [
         {
-          "duration": 225,
-          "name": "El Dorado International Airport",
-          "id": "BOG"
+          "duration": 90,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
       "returnLayovers": [
         {
-          "duration": 740,
-          "name": "El Dorado International Airport",
-          "id": "BOG"
+          "duration": 54,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
-      "bookingToken": "WyJDalJJT1Vkb1Qxa3llbWRxY1ZGQlJGOXdOR2RDUnkwdExTMHRMV3h0WjJFeE9DMXVNVUZCUVVGQlIzTjJNM280UkVGQlJtZEJFZ3RCVmpFeE9YeEJWakkwT1JvTENMaVlSQkFDR2dOQ1VrdzRISENmaVF3PSIsW1siR1JVIiwiMjAyNy0wMS0yMiIsIkJPRyIsbnVsbCwiQVYiLCIxNjAiXSxbIkJPRyIsIjIwMjctMDEtMjIiLCJNQ08iLG51bGwsIkFWIiwiMjE2Il1dLFtbIk1DTyIsIjIwMjctMDItMDkiLCJCT0ciLG51bGwsIkFWIiwiMTE5Il0sWyJCT0ciLCIyMDI3LTAyLTEwIiwiR1JVIixudWxsLCJBViIsIjI0OSJdXV0=",
-      "checkedAt": "2026-12-26T15:37:27.080707+00:00"
+      "bookingToken": "WyJDalJJWW5SWFdsQnFVRkl3YkdkQlNHOTNVR2RDUnkwdExTMHRMUzB0TFMxNWJHbHhOVUZCUVVGQlIzTjNXRWhCUVRaNFJ6aEJFZzFEVFRnMk9IeERUVGMwTXlNeUdnc0k3YXRZRUFJYUEwSlNURGdjY1BIUkR3PT0iLFtbIkdSVSIsIjIwMjctMDEtMjMiLCJQVFkiLG51bGwsIkNNIiwiNzAyIl0sWyJQVFkiLCIyMDI3LTAxLTIzIiwiTUNPIixudWxsLCJDTSIsIjU1OSJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiUFRZIixudWxsLCJDTSIsIjg2OCJdLFsiUFRZIiwiMjAyNy0wMi0wNyIsIkdSVSIsbnVsbCwiQ00iLCI3NDMiXV1d",
+      "checkedAt": "2026-12-27T00:31:37.935052+00:00"
     },
     {
       "routeId": "orlando-2027-teste",
       "origin": "GRU",
       "destination": "MCO",
-      "depart": "2027-01-22",
-      "returnDate": "2027-02-09",
-      "priceTotal": 12019,
+      "depart": "2027-01-23",
+      "returnDate": "2027-02-07",
+      "priceTotal": 14475,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
       "priceType": "roundtrip_selection",
@@ -163,51 +161,50 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-01-22 02:25"
+            "time": "2027-01-23 03:10"
           },
           "arrival_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-01-22 06:25"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 08:00"
           },
-          "duration": 360,
-          "airplane": "Airbus A320neo",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 160",
-          "legroom": "71 cm",
+          "flight_number": "CM 702",
+          "legroom": "76 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (76 cm)",
             "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 986 kg"
+            "Carbon emissions estimate: 1223 kg"
           ],
           "overnight": true
         },
         {
           "departure_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-01-22 10:10"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 09:30"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-01-22 14:25"
+            "time": "2027-01-23 13:01"
           },
-          "duration": 255,
-          "airplane": "Airbus A320",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 211,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 216",
-          "legroom": "71 cm",
+          "flight_number": "CM 559",
+          "legroom": "79 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (79 cm)",
             "In-seat USB outlet",
-            "Stream media to your device",
-            "Carbon emissions estimate: 739 kg"
+            "Carbon emissions estimate: 620 kg"
           ]
         }
       ],
@@ -216,80 +213,79 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-09 22:10"
+            "time": "2027-02-07 13:41"
           },
           "arrival_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-02-10 02:15"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 17:08"
           },
-          "duration": 245,
-          "airplane": "Airbus A320",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 207,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 119",
-          "legroom": "71 cm",
+          "flight_number": "CM 479",
+          "legroom": "79 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (79 cm)",
             "In-seat USB outlet",
-            "Stream media to your device",
-            "Carbon emissions estimate: 765 kg"
-          ],
-          "overnight": true
+            "Carbon emissions estimate: 658 kg"
+          ]
         },
         {
           "departure_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-02-10 07:55"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 18:37"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-10 16:15"
+            "time": "2027-02-08 03:35"
           },
-          "duration": 380,
-          "airplane": "Airbus A320neo",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 418,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 185",
-          "legroom": "71 cm",
+          "flight_number": "CM 810",
+          "legroom": "76 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (76 cm)",
             "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 947 kg"
-          ]
+            "Carbon emissions estimate: 1253 kg"
+          ],
+          "overnight": true
         }
       ],
-      "outboundDuration": 840,
-      "returnDuration": 965,
+      "outboundDuration": 711,
+      "returnDuration": 714,
       "outboundLayovers": [
         {
-          "duration": 225,
-          "name": "El Dorado International Airport",
-          "id": "BOG"
+          "duration": 90,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
       "returnLayovers": [
         {
-          "duration": 340,
-          "name": "El Dorado International Airport",
-          "id": "BOG"
+          "duration": 89,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
-      "bookingToken": "WyJDalJJT1Vkb1Qxa3llbWRxY1ZGQlJGOXdOR2RDUnkwdExTMHRMV3h0WjJFeE9DMXVNVUZCUVVGQlIzTjJNM280UkVGQlJtZEJFZ3RCVmpFeE9YeEJWakU0TlJvTENMR3RTUkFDR2dOQ1VrdzRISENnL2d3PSIsW1siR1JVIiwiMjAyNy0wMS0yMiIsIkJPRyIsbnVsbCwiQVYiLCIxNjAiXSxbIkJPRyIsIjIwMjctMDEtMjIiLCJNQ08iLG51bGwsIkFWIiwiMjE2Il1dLFtbIk1DTyIsIjIwMjctMDItMDkiLCJCT0ciLG51bGwsIkFWIiwiMTE5Il0sWyJCT0ciLCIyMDI3LTAyLTEwIiwiR1JVIixudWxsLCJBViIsIjE4NSJdXV0=",
-      "checkedAt": "2026-12-26T15:37:27.080707+00:00"
+      "bookingToken": "WyJDalJJWW5SWFdsQnFVRkl3YkdkQlNHOTNVR2RDUnkwdExTMHRMUzB0TFMxNWJHbHhOVUZCUVVGQlIzTjNXRWhCUVRaNFJ6aEJFZzFEVFRRM09YeERUVGd4TUNNeUdnc0k3YXRZRUFJYUEwSlNURGdjY1BIUkR3PT0iLFtbIkdSVSIsIjIwMjctMDEtMjMiLCJQVFkiLG51bGwsIkNNIiwiNzAyIl0sWyJQVFkiLCIyMDI3LTAxLTIzIiwiTUNPIixudWxsLCJDTSIsIjU1OSJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiUFRZIixudWxsLCJDTSIsIjQ3OSJdLFsiUFRZIiwiMjAyNy0wMi0wNyIsIkdSVSIsbnVsbCwiQ00iLCI4MTAiXV1d",
+      "checkedAt": "2026-12-27T00:31:37.935052+00:00"
     },
     {
       "routeId": "orlando-2027-teste",
       "origin": "GRU",
       "destination": "MCO",
-      "depart": "2027-01-22",
-      "returnDate": "2027-02-09",
-      "priceTotal": 72761,
+      "depart": "2027-01-23",
+      "returnDate": "2027-02-07",
+      "priceTotal": 15434,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
       "priceType": "roundtrip_selection",
@@ -303,51 +299,50 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-01-22 02:25"
+            "time": "2027-01-23 03:10"
           },
           "arrival_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-01-22 06:25"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 08:00"
           },
-          "duration": 360,
-          "airplane": "Airbus A320neo",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 160",
-          "legroom": "71 cm",
+          "flight_number": "CM 702",
+          "legroom": "76 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (76 cm)",
             "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 986 kg"
+            "Carbon emissions estimate: 1223 kg"
           ],
           "overnight": true
         },
         {
           "departure_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-01-22 10:10"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 09:30"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-01-22 14:25"
+            "time": "2027-01-23 13:01"
           },
-          "duration": 255,
-          "airplane": "Airbus A320",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 211,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 216",
-          "legroom": "71 cm",
+          "flight_number": "CM 559",
+          "legroom": "79 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (79 cm)",
             "In-seat USB outlet",
-            "Stream media to your device",
-            "Carbon emissions estimate: 739 kg"
+            "Carbon emissions estimate: 620 kg"
           ]
         }
       ],
@@ -356,87 +351,79 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-09 16:00"
+            "time": "2027-02-07 14:26"
           },
           "arrival_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-02-09 20:05"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 17:53"
           },
-          "duration": 245,
-          "airplane": "Airbus A320",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
-          "travel_class": "Business Class",
-          "flight_number": "AV 219",
-          "ticket_also_sold_by": [
-            "Gol"
-          ],
-          "legroom": "84 cm",
+          "duration": 207,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 868",
+          "legroom": "79 cm",
           "extensions": [
-            "Average legroom (84 cm)",
-            "In-seat power & USB outlets",
-            "Stream media to your device",
-            "Carbon emissions estimate: 1148 kg"
-          ],
-          "often_delayed_by_over_30_min": true
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 658 kg"
+          ]
         },
         {
           "departure_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-02-09 21:45"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 18:37"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-10 06:05"
+            "time": "2027-02-08 03:35"
           },
-          "duration": 380,
-          "airplane": "Airbus A320neo",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
-          "travel_class": "Business Class",
-          "flight_number": "AV 85",
-          "ticket_also_sold_by": [
-            "Gol"
-          ],
-          "legroom": "84 cm",
+          "duration": 418,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 810",
+          "legroom": "76 cm",
           "extensions": [
-            "Average legroom (84 cm)",
-            "In-seat power & USB outlets",
+            "Average legroom (76 cm)",
+            "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 1421 kg"
+            "Carbon emissions estimate: 1253 kg"
           ],
           "overnight": true
         }
       ],
-      "outboundDuration": 840,
-      "returnDuration": 725,
+      "outboundDuration": 711,
+      "returnDuration": 669,
       "outboundLayovers": [
         {
-          "duration": 225,
-          "name": "El Dorado International Airport",
-          "id": "BOG"
+          "duration": 90,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
       "returnLayovers": [
         {
-          "duration": 100,
-          "name": "El Dorado International Airport",
-          "id": "BOG"
+          "duration": 44,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
-      "bookingToken": "WyJDalJJT1Vkb1Qxa3llbWRxY1ZGQlJGOXdOR2RDUnkwdExTMHRMV3h0WjJFeE9DMXVNVUZCUVVGQlIzTjJNM280UkVGQlJtZEJFZ3BCVmpJeE9YeEJWamcxR2d3SW00eThBeEFDR2dOQ1VrdzRISEMxejA0PSIsW1siR1JVIiwiMjAyNy0wMS0yMiIsIkJPRyIsbnVsbCwiQVYiLCIxNjAiXSxbIkJPRyIsIjIwMjctMDEtMjIiLCJNQ08iLG51bGwsIkFWIiwiMjE2Il1dLFtbIk1DTyIsIjIwMjctMDItMDkiLCJCT0ciLG51bGwsIkFWIiwiMjE5Il0sWyJCT0ciLCIyMDI3LTAyLTA5IiwiR1JVIixudWxsLCJBViIsIjg1Il1dXQ==",
-      "checkedAt": "2026-12-26T15:37:27.080707+00:00"
+      "bookingToken": "WyJDalJJWW5SWFdsQnFVRkl3YkdkQlNHOTNVR2RDUnkwdExTMHRMUzB0TFMxNWJHbHhOVUZCUVVGQlIzTjNXRWhCUVRaNFJ6aEJFZzFEVFRnMk9IeERUVGd4TUNNeUdnc0l3cGxlRUFJYUEwSlNURGdjY00zV0VBPT0iLFtbIkdSVSIsIjIwMjctMDEtMjMiLCJQVFkiLG51bGwsIkNNIiwiNzAyIl0sWyJQVFkiLCIyMDI3LTAxLTIzIiwiTUNPIixudWxsLCJDTSIsIjU1OSJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiUFRZIixudWxsLCJDTSIsIjg2OCJdLFsiUFRZIiwiMjAyNy0wMi0wNyIsIkdSVSIsbnVsbCwiQ00iLCI4MTAiXV1d",
+      "checkedAt": "2026-12-27T00:31:37.935052+00:00"
     },
     {
       "routeId": "orlando-2027-teste",
       "origin": "GRU",
       "destination": "MCO",
-      "depart": "2027-01-22",
-      "returnDate": "2027-02-09",
-      "priceTotal": 73681,
+      "depart": "2027-01-23",
+      "returnDate": "2027-02-07",
+      "priceTotal": 15434,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
       "priceType": "roundtrip_selection",
@@ -450,51 +437,50 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-01-22 02:25"
+            "time": "2027-01-23 03:10"
           },
           "arrival_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-01-22 06:25"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 08:00"
           },
-          "duration": 360,
-          "airplane": "Airbus A320neo",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 160",
-          "legroom": "71 cm",
+          "flight_number": "CM 702",
+          "legroom": "76 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (76 cm)",
             "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 986 kg"
+            "Carbon emissions estimate: 1223 kg"
           ],
           "overnight": true
         },
         {
           "departure_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-01-22 10:10"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 09:30"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-01-22 14:25"
+            "time": "2027-01-23 13:01"
           },
-          "duration": 255,
-          "airplane": "Airbus A320",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 211,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 216",
-          "legroom": "71 cm",
+          "flight_number": "CM 559",
+          "legroom": "79 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (79 cm)",
             "In-seat USB outlet",
-            "Stream media to your device",
-            "Carbon emissions estimate: 739 kg"
+            "Carbon emissions estimate: 620 kg"
           ]
         }
       ],
@@ -503,83 +489,359 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-09 08:00"
+            "time": "2027-02-07 15:02"
           },
           "arrival_airport": {
-            "name": "Aeroporto Internacional de Newark",
-            "id": "EWR",
-            "time": "2027-02-09 10:40"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 18:29"
           },
-          "duration": 160,
+          "duration": 207,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 459",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 658 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 21:30"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+            "id": "GRU",
+            "time": "2027-02-08 06:30"
+          },
+          "duration": 420,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 759",
+          "legroom": "76 cm",
+          "extensions": [
+            "Average legroom (76 cm)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1253 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "outboundDuration": 711,
+      "returnDuration": 808,
+      "outboundLayovers": [
+        {
+          "duration": 90,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
+        }
+      ],
+      "returnLayovers": [
+        {
+          "duration": 181,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
+        }
+      ],
+      "bookingToken": "WyJDalJJWW5SWFdsQnFVRkl3YkdkQlNHOTNVR2RDUnkwdExTMHRMUzB0TFMxNWJHbHhOVUZCUVVGQlIzTjNXRWhCUVRaNFJ6aEJFZzFEVFRRMU9YeERUVGMxT1NNeEdnc0l3cGxlRUFJYUEwSlNURGdjY00zV0VBPT0iLFtbIkdSVSIsIjIwMjctMDEtMjMiLCJQVFkiLG51bGwsIkNNIiwiNzAyIl0sWyJQVFkiLCIyMDI3LTAxLTIzIiwiTUNPIixudWxsLCJDTSIsIjU1OSJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiUFRZIixudWxsLCJDTSIsIjQ1OSJdLFsiUFRZIiwiMjAyNy0wMi0wNyIsIkdSVSIsbnVsbCwiQ00iLCI3NTkiXV1d",
+      "checkedAt": "2026-12-27T00:31:37.935052+00:00"
+    },
+    {
+      "routeId": "orlando-2027-teste",
+      "origin": "GRU",
+      "destination": "MCO",
+      "depart": "2027-01-23",
+      "returnDate": "2027-02-07",
+      "priceTotal": 16172,
+      "currency": "BRL",
+      "source": "SerpApi / Google Flights",
+      "priceType": "roundtrip_selection",
+      "roundTripConfirmed": true,
+      "passengers": {
+        "adults": 2,
+        "children": 1
+      },
+      "outboundFlights": [
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+            "id": "GRU",
+            "time": "2027-01-23 03:10"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 08:00"
+          },
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 702",
+          "legroom": "76 cm",
+          "extensions": [
+            "Average legroom (76 cm)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1223 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 09:30"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Orlando",
+            "id": "MCO",
+            "time": "2027-01-23 13:01"
+          },
+          "duration": 211,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 559",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 620 kg"
+          ]
+        }
+      ],
+      "returnFlights": [
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de Orlando",
+            "id": "MCO",
+            "time": "2027-02-07 10:52"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 14:22"
+          },
+          "duration": 210,
+          "airplane": "Boeing 737MAX 8 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 239",
+          "legroom": "76 cm",
+          "extensions": [
+            "Average legroom (76 cm)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 556 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 15:17"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+            "id": "GRU",
+            "time": "2027-02-08 00:15"
+          },
+          "duration": 418,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 800",
+          "legroom": "76 cm",
+          "extensions": [
+            "Average legroom (76 cm)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1253 kg"
+          ]
+        }
+      ],
+      "outboundDuration": 711,
+      "returnDuration": 683,
+      "outboundLayovers": [
+        {
+          "duration": 90,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
+        }
+      ],
+      "returnLayovers": [
+        {
+          "duration": 55,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
+        }
+      ],
+      "bookingToken": "WyJDalJJWW5SWFdsQnFVRkl3YkdkQlNHOTNVR2RDUnkwdExTMHRMUzB0TFMxNWJHbHhOVUZCUVVGQlIzTjNXRWhCUVRaNFJ6aEJFZzFEVFRJek9YeERUVGd3TUNNeUdnc0ltTnBpRUFJYUEwSlNURGdjY05tOEVRPT0iLFtbIkdSVSIsIjIwMjctMDEtMjMiLCJQVFkiLG51bGwsIkNNIiwiNzAyIl0sWyJQVFkiLCIyMDI3LTAxLTIzIiwiTUNPIixudWxsLCJDTSIsIjU1OSJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiUFRZIixudWxsLCJDTSIsIjIzOSJdLFsiUFRZIiwiMjAyNy0wMi0wNyIsIkdSVSIsbnVsbCwiQ00iLCI4MDAiXV1d",
+      "checkedAt": "2026-12-27T00:31:37.935052+00:00"
+    },
+    {
+      "routeId": "orlando-2027-teste",
+      "origin": "GRU",
+      "destination": "MCO",
+      "depart": "2027-01-23",
+      "returnDate": "2027-02-07",
+      "priceTotal": 36373,
+      "currency": "BRL",
+      "source": "SerpApi / Google Flights",
+      "priceType": "roundtrip_selection",
+      "roundTripConfirmed": true,
+      "passengers": {
+        "adults": 2,
+        "children": 1
+      },
+      "outboundFlights": [
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+            "id": "GRU",
+            "time": "2027-01-23 03:10"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 08:00"
+          },
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 702",
+          "legroom": "76 cm",
+          "extensions": [
+            "Average legroom (76 cm)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1223 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 09:30"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Orlando",
+            "id": "MCO",
+            "time": "2027-01-23 13:01"
+          },
+          "duration": 211,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 559",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 620 kg"
+          ]
+        }
+      ],
+      "returnFlights": [
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de Orlando",
+            "id": "MCO",
+            "time": "2027-02-07 08:46"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional O'Hare",
+            "id": "ORD",
+            "time": "2027-02-07 11:04"
+          },
+          "duration": 198,
           "airplane": "Boeing 737",
           "airline": "United",
           "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
           "travel_class": "Economy",
-          "flight_number": "UA 1718",
+          "flight_number": "UA 2315",
           "legroom": "76 cm",
           "extensions": [
             "Average legroom (76 cm)",
             "Wi-Fi for a fee",
             "In-seat power outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 479 kg"
+            "Carbon emissions estimate: 541 kg"
           ]
         },
         {
           "departure_airport": {
-            "name": "Aeroporto Internacional de Newark",
-            "id": "EWR",
-            "time": "2027-02-09 19:30"
+            "name": "Aeroporto Internacional O'Hare",
+            "id": "ORD",
+            "time": "2027-02-07 17:50"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-10 07:10"
+            "time": "2027-02-08 07:15"
           },
-          "duration": 580,
-          "airplane": "Boeing 787",
+          "duration": 625,
+          "airplane": "Boeing 787-10",
           "airline": "United",
           "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
           "travel_class": "Economy",
-          "flight_number": "UA 149",
+          "flight_number": "UA 845",
           "legroom": "79 cm",
           "extensions": [
             "Average legroom (79 cm)",
             "Wi-Fi for a fee",
             "In-seat power & USB outlets",
             "On-demand video",
-            "Carbon emissions estimate: 1388 kg"
+            "Carbon emissions estimate: 1413 kg"
           ],
           "overnight": true,
           "often_delayed_by_over_30_min": true
         }
       ],
-      "outboundDuration": 840,
-      "returnDuration": 1270,
+      "outboundDuration": 711,
+      "returnDuration": 1229,
       "outboundLayovers": [
         {
-          "duration": 225,
-          "name": "El Dorado International Airport",
-          "id": "BOG"
+          "duration": 90,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
       "returnLayovers": [
         {
-          "duration": 530,
-          "name": "Aeroporto Internacional de Newark",
-          "id": "EWR"
+          "duration": 406,
+          "name": "Aeroporto Internacional O'Hare",
+          "id": "ORD"
         }
       ],
-      "bookingToken": "WyJDalJJT1Vkb1Qxa3llbWRxY1ZGQlJGOXdOR2RDUnkwdExTMHRMV3h0WjJFeE9DMXVNVUZCUVVGQlIzTjJNM280UkVGQlJtZEJFZ3hWUVRFM01UaDhWVUV4TkRrYURBanEyc0VERUFJYUEwSlNURGdjY05IT1R3PT0iLFtbIkdSVSIsIjIwMjctMDEtMjIiLCJCT0ciLG51bGwsIkFWIiwiMTYwIl0sWyJCT0ciLCIyMDI3LTAxLTIyIiwiTUNPIixudWxsLCJBViIsIjIxNiJdXSxbWyJNQ08iLCIyMDI3LTAyLTA5IiwiRVdSIixudWxsLCJVQSIsIjE3MTgiXSxbIkVXUiIsIjIwMjctMDItMDkiLCJHUlUiLG51bGwsIlVBIiwiMTQ5Il1dXQ==",
-      "checkedAt": "2026-12-26T15:37:27.080707+00:00"
+      "bookingToken": "WyJDalJJWW5SWFdsQnFVRkl3YkdkQlNHOTNVR2RDUnkwdExTMHRMUzB0TFMxNWJHbHhOVUZCUVVGQlIzTjNXRWhCUVRaNFJ6aEJFZzVWUVRJek1UVjhWVUU0TkRVak1Sb01DTzcvM1FFUUFob0RRbEpNT0J4d3phWW4iLFtbIkdSVSIsIjIwMjctMDEtMjMiLCJQVFkiLG51bGwsIkNNIiwiNzAyIl0sWyJQVFkiLCIyMDI3LTAxLTIzIiwiTUNPIixudWxsLCJDTSIsIjU1OSJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiT1JEIixudWxsLCJVQSIsIjIzMTUiXSxbIk9SRCIsIjIwMjctMDItMDciLCJHUlUiLG51bGwsIlVBIiwiODQ1Il1dXQ==",
+      "checkedAt": "2026-12-27T00:31:37.935052+00:00"
     },
     {
       "routeId": "orlando-2027-teste",
       "origin": "GRU",
       "destination": "MCO",
-      "depart": "2027-01-22",
-      "returnDate": "2027-02-09",
-      "priceTotal": 76440,
+      "depart": "2027-01-23",
+      "returnDate": "2027-02-07",
+      "priceTotal": 39882,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
       "priceType": "roundtrip_selection",
@@ -593,51 +855,50 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-01-22 02:25"
+            "time": "2027-01-23 03:10"
           },
           "arrival_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-01-22 06:25"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 08:00"
           },
-          "duration": 360,
-          "airplane": "Airbus A320neo",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 160",
-          "legroom": "71 cm",
+          "flight_number": "CM 702",
+          "legroom": "76 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (76 cm)",
             "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 986 kg"
+            "Carbon emissions estimate: 1223 kg"
           ],
           "overnight": true
         },
         {
           "departure_airport": {
-            "name": "El Dorado International Airport",
-            "id": "BOG",
-            "time": "2027-01-22 10:10"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-23 09:30"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-01-22 14:25"
+            "time": "2027-01-23 13:01"
           },
-          "duration": 255,
-          "airplane": "Airbus A320",
-          "airline": "Avianca",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AV.png",
+          "duration": 211,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AV 216",
-          "legroom": "71 cm",
+          "flight_number": "CM 559",
+          "legroom": "79 cm",
           "extensions": [
-            "Below average legroom (71 cm)",
+            "Average legroom (79 cm)",
             "In-seat USB outlet",
-            "Stream media to your device",
-            "Carbon emissions estimate: 739 kg"
+            "Carbon emissions estimate: 620 kg"
           ]
         }
       ],
@@ -646,74 +907,75 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-09 17:06"
+            "time": "2027-02-07 19:17"
           },
           "arrival_airport": {
-            "name": "Aeroporto Intercontinental George Bush",
-            "id": "IAH",
-            "time": "2027-02-09 18:59"
+            "name": "Aeroporto Internacional Washington Dulles",
+            "id": "IAD",
+            "time": "2027-02-07 21:29"
           },
-          "duration": 173,
-          "airplane": "Boeing 737",
+          "duration": 132,
+          "airplane": "Boeing 737MAX 9 Passenger",
           "airline": "United",
           "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
           "travel_class": "Economy",
-          "flight_number": "UA 1872",
+          "flight_number": "UA 1997",
           "legroom": "76 cm",
           "extensions": [
             "Average legroom (76 cm)",
             "Wi-Fi for a fee",
-            "In-seat power outlet",
-            "Stream media to your device",
-            "Carbon emissions estimate: 492 kg"
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 325 kg"
           ]
         },
         {
           "departure_airport": {
-            "name": "Aeroporto Intercontinental George Bush",
-            "id": "IAH",
-            "time": "2027-02-09 20:45"
+            "name": "Aeroporto Internacional Washington Dulles",
+            "id": "IAD",
+            "time": "2027-02-07 22:25"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-10 09:30"
+            "time": "2027-02-08 10:20"
           },
-          "duration": 585,
-          "airplane": "Boeing 787",
+          "duration": 595,
+          "airplane": "Boeing 767",
           "airline": "United",
           "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
           "travel_class": "Economy",
-          "flight_number": "UA 62",
+          "flight_number": "UA 861",
           "legroom": "79 cm",
           "extensions": [
             "Average legroom (79 cm)",
             "Wi-Fi for a fee",
             "In-seat power & USB outlets",
             "On-demand video",
-            "Carbon emissions estimate: 1375 kg"
+            "Carbon emissions estimate: 1973 kg"
           ],
-          "overnight": true
+          "overnight": true,
+          "often_delayed_by_over_30_min": true
         }
       ],
-      "outboundDuration": 840,
-      "returnDuration": 864,
+      "outboundDuration": 711,
+      "returnDuration": 783,
       "outboundLayovers": [
         {
-          "duration": 225,
-          "name": "El Dorado International Airport",
-          "id": "BOG"
+          "duration": 90,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
       "returnLayovers": [
         {
-          "duration": 106,
-          "name": "Aeroporto Intercontinental George Bush",
-          "id": "IAH"
+          "duration": 56,
+          "name": "Aeroporto Internacional Washington Dulles",
+          "id": "IAD"
         }
       ],
-      "bookingToken": "WyJDalJJT1Vkb1Qxa3llbWRxY1ZGQlJGOXdOR2RDUnkwdExTMHRMV3h0WjJFeE9DMXVNVUZCUVVGQlIzTjJNM280UkVGQlJtZEJFZ3RWUVRFNE56SjhWVUUyTWhvTUNOVEcwZ01RQWhvRFFsSk1PQnh3cGN4UyIsW1siR1JVIiwiMjAyNy0wMS0yMiIsIkJPRyIsbnVsbCwiQVYiLCIxNjAiXSxbIkJPRyIsIjIwMjctMDEtMjIiLCJNQ08iLG51bGwsIkFWIiwiMjE2Il1dLFtbIk1DTyIsIjIwMjctMDItMDkiLCJJQUgiLG51bGwsIlVBIiwiMTg3MiJdLFsiSUFIIiwiMjAyNy0wMi0wOSIsIkdSVSIsbnVsbCwiVUEiLCI2MiJdXV0=",
-      "checkedAt": "2026-12-26T15:37:27.080707+00:00"
+      "bookingToken": "WyJDalJJWW5SWFdsQnFVRkl3YkdkQlNHOTNVR2RDUnkwdExTMHRMUzB0TFMxNWJHbHhOVUZCUVVGQlIzTjNXRWhCUVRaNFJ6aEJFZ3hWUVRFNU9UZDhWVUU0TmpFYURBaWN0Zk1CRUFJYUEwSlNURGdjY1BhTEt3PT0iLFtbIkdSVSIsIjIwMjctMDEtMjMiLCJQVFkiLG51bGwsIkNNIiwiNzAyIl0sWyJQVFkiLCIyMDI3LTAxLTIzIiwiTUNPIixudWxsLCJDTSIsIjU1OSJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiSUFEIixudWxsLCJVQSIsIjE5OTciXSxbIklBRCIsIjIwMjctMDItMDciLCJHUlUiLG51bGwsIlVBIiwiODYxIl1dXQ==",
+      "checkedAt": "2026-12-27T00:31:37.935052+00:00"
     }
   ],
   "errors": [],
@@ -722,8 +984,8 @@
   "query": {
     "origin": "GRU",
     "destination": "MCO",
-    "depart": "2027-01-22",
-    "returnDate": "2027-02-09",
+    "depart": "2027-01-23",
+    "returnDate": "2027-02-07",
     "adults": 2,
     "children": 1
   }
