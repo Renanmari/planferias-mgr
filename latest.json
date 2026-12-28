@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T00:51:58.245143+00:00",
+  "updated_at": "2026-12-28T19:56:30.870556+00:00",
   "source": "SerpApi / Google Flights",
   "status": "completed",
   "offers": [
@@ -7,9 +7,9 @@
       "routeId": "orlando-2027-teste",
       "origin": "GRU",
       "destination": "MCO",
-      "depart": "2027-01-23",
-      "returnDate": "2027-02-09",
-      "priceTotal": 15504,
+      "depart": "2027-01-24",
+      "returnDate": "2027-02-07",
+      "priceTotal": 13521,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
       "priceType": "roundtrip_selection",
@@ -23,80 +23,50 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-01-23 00:05"
+            "time": "2027-01-24 04:50"
           },
           "arrival_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-01-23 06:45"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-24 09:40"
           },
-          "duration": 520,
-          "airplane": "Boeing 777",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AA 906",
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "Wi-Fi for a fee",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1411 kg"
-          ],
-          "overnight": true,
-          "often_delayed_by_over_30_min": true
-        },
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-01-23 09:28"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de Charlotte/Douglas",
-            "id": "CLT",
-            "time": "2027-01-23 11:40"
-          },
-          "duration": 132,
-          "airplane": "Boeing 737",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
-          "travel_class": "Economy",
-          "flight_number": "AA 2065",
+          "flight_number": "CM 744",
           "legroom": "76 cm",
           "extensions": [
             "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
+            "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 385 kg"
-          ]
+            "Carbon emissions estimate: 1265 kg"
+          ],
+          "overnight": true
         },
         {
           "departure_airport": {
-            "name": "Aeroporto Internacional de Charlotte/Douglas",
-            "id": "CLT",
-            "time": "2027-01-23 14:55"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-24 18:45"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-01-23 16:44"
+            "time": "2027-01-24 22:22"
           },
-          "duration": 109,
-          "airplane": "Airbus A321",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "duration": 217,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AA 1722",
-          "legroom": "76 cm",
+          "flight_number": "CM 434",
+          "legroom": "79 cm",
           "extensions": [
-            "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Stream media to your device",
-            "Carbon emissions estimate: 326 kg"
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 620 kg"
           ]
         }
       ],
@@ -105,295 +75,79 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-09 07:55"
+            "time": "2027-02-07 13:41"
           },
           "arrival_airport": {
-            "name": "Aeroporto de LaGuardia",
-            "id": "LGA",
-            "time": "2027-02-09 10:33"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 17:08"
           },
-          "duration": 158,
-          "airplane": "Airbus A321",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "duration": 207,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AA 2146",
-          "legroom": "76 cm",
+          "flight_number": "CM 479",
+          "legroom": "79 cm",
           "extensions": [
-            "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Stream media to your device",
-            "Carbon emissions estimate: 554 kg"
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 658 kg"
           ]
         },
         {
           "departure_airport": {
-            "name": "Aeroporto Internacional John F. Kennedy",
-            "id": "JFK",
-            "time": "2027-02-09 18:15"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 18:37"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-10 06:05"
+            "time": "2027-02-08 03:35"
           },
-          "duration": 590,
-          "airplane": "Boeing 787",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "duration": 418,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AA 951",
-          "legroom": "79 cm",
+          "flight_number": "CM 810",
+          "legroom": "76 cm",
           "extensions": [
-            "Average legroom (79 cm)",
-            "Wi-Fi for a fee",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1486 kg"
+            "Average legroom (76 cm)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1253 kg"
           ],
           "overnight": true
         }
       ],
-      "outboundDuration": 1119,
-      "returnDuration": 1210,
+      "outboundDuration": 1172,
+      "returnDuration": 714,
       "outboundLayovers": [
         {
-          "duration": 163,
-          "name": "Aeroporto Internacional de Miami",
-          "id": "MIA"
-        },
-        {
-          "duration": 195,
-          "name": "Aeroporto Internacional de Charlotte/Douglas",
-          "id": "CLT"
+          "duration": 545,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
       "returnLayovers": [
         {
-          "duration": 462,
-          "name": "Aeroporto Internacional John F. Kennedy",
-          "id": "LGA"
-        }
-      ],
-      "bookingToken": "WyJDalJJZEU1S2QyWkNUbmxvU0VWQlZXRlVNM2RDUnkwdExTMHRMUzB0TFMxdmVXaDFNMEZCUVVGQlIzTjRjM0puUjBvdE1rRkJFZ3hCUVRJeE5EWjhRVUU1TlRFYUN3aU4wRjRRQWhvRFFsSk1PQnh3b3VBUSIsW1siR1JVIiwiMjAyNy0wMS0yMyIsIk1JQSIsbnVsbCwiQUEiLCI5MDYiXSxbIk1JQSIsIjIwMjctMDEtMjMiLCJDTFQiLG51bGwsIkFBIiwiMjA2NSJdLFsiQ0xUIiwiMjAyNy0wMS0yMyIsIk1DTyIsbnVsbCwiQUEiLCIxNzIyIl1dLFtbIk1DTyIsIjIwMjctMDItMDkiLCJMR0EiLG51bGwsIkFBIiwiMjE0NiJdLFsiSkZLIiwiMjAyNy0wMi0wOSIsIkdSVSIsbnVsbCwiQUEiLCI5NTEiXV1d",
-      "checkedAt": "2026-12-28T00:51:58.245143+00:00"
-    },
-    {
-      "routeId": "orlando-2027-teste",
-      "origin": "GRU",
-      "destination": "MCO",
-      "depart": "2027-01-23",
-      "returnDate": "2027-02-09",
-      "priceTotal": 15504,
-      "currency": "BRL",
-      "source": "SerpApi / Google Flights",
-      "priceType": "roundtrip_selection",
-      "roundTripConfirmed": true,
-      "passengers": {
-        "adults": 2,
-        "children": 1
-      },
-      "outboundFlights": [
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
-            "id": "GRU",
-            "time": "2027-01-23 00:05"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-01-23 06:45"
-          },
-          "duration": 520,
-          "airplane": "Boeing 777",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
-          "travel_class": "Economy",
-          "flight_number": "AA 906",
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "Wi-Fi for a fee",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1411 kg"
-          ],
-          "overnight": true,
-          "often_delayed_by_over_30_min": true
-        },
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-01-23 09:28"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de Charlotte/Douglas",
-            "id": "CLT",
-            "time": "2027-01-23 11:40"
-          },
-          "duration": 132,
-          "airplane": "Boeing 737",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
-          "travel_class": "Economy",
-          "flight_number": "AA 2065",
-          "legroom": "76 cm",
-          "extensions": [
-            "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Stream media to your device",
-            "Carbon emissions estimate: 385 kg"
-          ]
-        },
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de Charlotte/Douglas",
-            "id": "CLT",
-            "time": "2027-01-23 14:55"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de Orlando",
-            "id": "MCO",
-            "time": "2027-01-23 16:44"
-          },
-          "duration": 109,
-          "airplane": "Airbus A321",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
-          "travel_class": "Economy",
-          "flight_number": "AA 1722",
-          "legroom": "76 cm",
-          "extensions": [
-            "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Stream media to your device",
-            "Carbon emissions estimate: 326 kg"
-          ]
-        }
-      ],
-      "returnFlights": [
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de Orlando",
-            "id": "MCO",
-            "time": "2027-02-09 11:32"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Nacional Ronald Reagan de Washington",
-            "id": "DCA",
-            "time": "2027-02-09 13:46"
-          },
-          "duration": 134,
-          "airplane": "Boeing 737",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
-          "travel_class": "Economy",
-          "flight_number": "AA 2435",
-          "legroom": "76 cm",
-          "extensions": [
-            "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Stream media to your device",
-            "Carbon emissions estimate: 410 kg"
-          ]
-        },
-        {
-          "departure_airport": {
-            "name": "Aeroporto Nacional Ronald Reagan de Washington",
-            "id": "DCA",
-            "time": "2027-02-09 14:59"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional John F. Kennedy",
-            "id": "JFK",
-            "time": "2027-02-09 16:28"
-          },
           "duration": 89,
-          "airplane": "Embraer 175",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
-          "travel_class": "Economy",
-          "flight_number": "AA 4522",
-          "legroom": "76 cm",
-          "extensions": [
-            "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Stream media to your device",
-            "Carbon emissions estimate: 279 kg"
-          ],
-          "plane_and_crew_by": "Republic Airways as American Eagle"
-        },
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional John F. Kennedy",
-            "id": "JFK",
-            "time": "2027-02-09 18:15"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
-            "id": "GRU",
-            "time": "2027-02-10 06:05"
-          },
-          "duration": 590,
-          "airplane": "Boeing 787",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
-          "travel_class": "Economy",
-          "flight_number": "AA 951",
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "Wi-Fi for a fee",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1486 kg"
-          ],
-          "overnight": true
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
-      "outboundDuration": 1119,
-      "returnDuration": 993,
-      "outboundLayovers": [
-        {
-          "duration": 163,
-          "name": "Aeroporto Internacional de Miami",
-          "id": "MIA"
-        },
-        {
-          "duration": 195,
-          "name": "Aeroporto Internacional de Charlotte/Douglas",
-          "id": "CLT"
-        }
-      ],
-      "returnLayovers": [
-        {
-          "duration": 73,
-          "name": "Aeroporto Nacional Ronald Reagan de Washington",
-          "id": "DCA"
-        },
-        {
-          "duration": 107,
-          "name": "Aeroporto Internacional John F. Kennedy",
-          "id": "JFK"
-        }
-      ],
-      "bookingToken": "WyJDalJJZEU1S2QyWkNUbmxvU0VWQlZXRlVNM2RDUnkwdExTMHRMUzB0TFMxdmVXaDFNMEZCUVVGQlIzTjRjM0puUjBvdE1rRkJFaE5CUVRJME16VjhRVUUwTlRJeWZFRkJPVFV4R2dzSWpkQmVFQUlhQTBKU1REZ2NjS0xnRUE9PSIsW1siR1JVIiwiMjAyNy0wMS0yMyIsIk1JQSIsbnVsbCwiQUEiLCI5MDYiXSxbIk1JQSIsIjIwMjctMDEtMjMiLCJDTFQiLG51bGwsIkFBIiwiMjA2NSJdLFsiQ0xUIiwiMjAyNy0wMS0yMyIsIk1DTyIsbnVsbCwiQUEiLCIxNzIyIl1dLFtbIk1DTyIsIjIwMjctMDItMDkiLCJEQ0EiLG51bGwsIkFBIiwiMjQzNSJdLFsiRENBIiwiMjAyNy0wMi0wOSIsIkpGSyIsbnVsbCwiQUEiLCI0NTIyIl0sWyJKRksiLCIyMDI3LTAyLTA5IiwiR1JVIixudWxsLCJBQSIsIjk1MSJdXV0=",
-      "checkedAt": "2026-12-28T00:51:58.245143+00:00"
+      "bookingToken": "WyJDalJJVUdKeVpIcEllVWREUkZWQlFXUnFNWGRDUnkwdExTMHRMUzEyZEdSNU1TMXVNVUZCUVVGQlIzTjVkbll3UjNSSlV6SkJFZzFEVFRRM09YeERUVGd4TUNNeUdnc0kwc0pTRUFJYUEwSlNURGdjY05URERnPT0iLFtbIkdSVSIsIjIwMjctMDEtMjQiLCJQVFkiLG51bGwsIkNNIiwiNzQ0Il0sWyJQVFkiLCIyMDI3LTAxLTI0IiwiTUNPIixudWxsLCJDTSIsIjQzNCJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiUFRZIixudWxsLCJDTSIsIjQ3OSJdLFsiUFRZIiwiMjAyNy0wMi0wNyIsIkdSVSIsbnVsbCwiQ00iLCI4MTAiXV1d",
+      "checkedAt": "2026-12-28T19:56:30.870556+00:00"
     },
     {
       "routeId": "orlando-2027-teste",
       "origin": "GRU",
       "destination": "MCO",
-      "depart": "2027-01-23",
-      "returnDate": "2027-02-09",
-      "priceTotal": 17054,
+      "depart": "2027-01-24",
+      "returnDate": "2027-02-07",
+      "priceTotal": 13521,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
       "priceType": "roundtrip_selection",
@@ -407,80 +161,50 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-01-23 00:05"
+            "time": "2027-01-24 04:50"
           },
           "arrival_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-01-23 06:45"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-24 09:40"
           },
-          "duration": 520,
-          "airplane": "Boeing 777",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AA 906",
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "Wi-Fi for a fee",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1411 kg"
-          ],
-          "overnight": true,
-          "often_delayed_by_over_30_min": true
-        },
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-01-23 09:28"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de Charlotte/Douglas",
-            "id": "CLT",
-            "time": "2027-01-23 11:40"
-          },
-          "duration": 132,
-          "airplane": "Boeing 737",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
-          "travel_class": "Economy",
-          "flight_number": "AA 2065",
+          "flight_number": "CM 744",
           "legroom": "76 cm",
           "extensions": [
             "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
+            "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 385 kg"
-          ]
+            "Carbon emissions estimate: 1265 kg"
+          ],
+          "overnight": true
         },
         {
           "departure_airport": {
-            "name": "Aeroporto Internacional de Charlotte/Douglas",
-            "id": "CLT",
-            "time": "2027-01-23 14:55"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-24 18:45"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-01-23 16:44"
+            "time": "2027-01-24 22:22"
           },
-          "duration": 109,
-          "airplane": "Airbus A321",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "duration": 217,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AA 1722",
-          "legroom": "76 cm",
+          "flight_number": "CM 434",
+          "legroom": "79 cm",
           "extensions": [
-            "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Stream media to your device",
-            "Carbon emissions estimate: 326 kg"
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 620 kg"
           ]
         }
       ],
@@ -489,87 +213,79 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-09 11:56"
+            "time": "2027-02-07 14:26"
           },
           "arrival_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-02-09 13:10"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 17:53"
           },
-          "duration": 74,
+          "duration": 207,
           "airplane": "Boeing 737",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AA 2468",
-          "legroom": "76 cm",
+          "flight_number": "CM 868",
+          "legroom": "79 cm",
           "extensions": [
-            "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Stream media to your device",
-            "Carbon emissions estimate: 194 kg"
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 658 kg"
           ]
         },
         {
           "departure_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-02-09 19:45"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 18:47"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-10 06:20"
+            "time": "2027-02-08 03:45"
           },
-          "duration": 515,
-          "airplane": "Boeing 777",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "duration": 418,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AA 929",
-          "legroom": "79 cm",
+          "flight_number": "CM 743",
+          "legroom": "76 cm",
           "extensions": [
-            "Average legroom (79 cm)",
-            "Wi-Fi for a fee",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1555 kg"
+            "Average legroom (76 cm)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1211 kg"
           ],
           "overnight": true
         }
       ],
-      "outboundDuration": 1119,
-      "returnDuration": 984,
+      "outboundDuration": 1172,
+      "returnDuration": 679,
       "outboundLayovers": [
         {
-          "duration": 163,
-          "name": "Aeroporto Internacional de Miami",
-          "id": "MIA"
-        },
-        {
-          "duration": 195,
-          "name": "Aeroporto Internacional de Charlotte/Douglas",
-          "id": "CLT"
+          "duration": 545,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
       "returnLayovers": [
         {
-          "duration": 395,
-          "name": "Aeroporto Internacional de Miami",
-          "id": "MIA"
+          "duration": 54,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
-      "bookingToken": "WyJDalJJZEU1S2QyWkNUbmxvU0VWQlZXRlVNM2RDUnkwdExTMHRMUzB0TFMxdmVXaDFNMEZCUVVGQlIzTjRjM0puUjBvdE1rRkJFZ3hCUVRJME5qaDhRVUU1TWprYUN3aU1pMmdRQWhvRFFsSk1PQnh3MUxZUyIsW1siR1JVIiwiMjAyNy0wMS0yMyIsIk1JQSIsbnVsbCwiQUEiLCI5MDYiXSxbIk1JQSIsIjIwMjctMDEtMjMiLCJDTFQiLG51bGwsIkFBIiwiMjA2NSJdLFsiQ0xUIiwiMjAyNy0wMS0yMyIsIk1DTyIsbnVsbCwiQUEiLCIxNzIyIl1dLFtbIk1DTyIsIjIwMjctMDItMDkiLCJNSUEiLG51bGwsIkFBIiwiMjQ2OCJdLFsiTUlBIiwiMjAyNy0wMi0wOSIsIkdSVSIsbnVsbCwiQUEiLCI5MjkiXV1d",
-      "checkedAt": "2026-12-28T00:51:58.245143+00:00"
+      "bookingToken": "WyJDalJJVUdKeVpIcEllVWREUkZWQlFXUnFNWGRDUnkwdExTMHRMUzEyZEdSNU1TMXVNVUZCUVVGQlIzTjVkbll3UjNSSlV6SkJFZzFEVFRnMk9IeERUVGMwTXlNeUdnc0kwc0pTRUFJYUEwSlNURGdjY05URERnPT0iLFtbIkdSVSIsIjIwMjctMDEtMjQiLCJQVFkiLG51bGwsIkNNIiwiNzQ0Il0sWyJQVFkiLCIyMDI3LTAxLTI0IiwiTUNPIixudWxsLCJDTSIsIjQzNCJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiUFRZIixudWxsLCJDTSIsIjg2OCJdLFsiUFRZIiwiMjAyNy0wMi0wNyIsIkdSVSIsbnVsbCwiQ00iLCI3NDMiXV1d",
+      "checkedAt": "2026-12-28T19:56:30.870556+00:00"
     },
     {
       "routeId": "orlando-2027-teste",
       "origin": "GRU",
       "destination": "MCO",
-      "depart": "2027-01-23",
-      "returnDate": "2027-02-09",
-      "priceTotal": 17054,
+      "depart": "2027-01-24",
+      "returnDate": "2027-02-07",
+      "priceTotal": 14475,
       "currency": "BRL",
       "source": "SerpApi / Google Flights",
       "priceType": "roundtrip_selection",
@@ -583,80 +299,50 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-01-23 00:05"
+            "time": "2027-01-24 04:50"
           },
           "arrival_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-01-23 06:45"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-24 09:40"
           },
-          "duration": 520,
-          "airplane": "Boeing 777",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AA 906",
-          "legroom": "79 cm",
-          "extensions": [
-            "Average legroom (79 cm)",
-            "Wi-Fi for a fee",
-            "In-seat power & USB outlets",
-            "On-demand video",
-            "Carbon emissions estimate: 1411 kg"
-          ],
-          "overnight": true,
-          "often_delayed_by_over_30_min": true
-        },
-        {
-          "departure_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-01-23 09:28"
-          },
-          "arrival_airport": {
-            "name": "Aeroporto Internacional de Charlotte/Douglas",
-            "id": "CLT",
-            "time": "2027-01-23 11:40"
-          },
-          "duration": 132,
-          "airplane": "Boeing 737",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
-          "travel_class": "Economy",
-          "flight_number": "AA 2065",
+          "flight_number": "CM 744",
           "legroom": "76 cm",
           "extensions": [
             "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
+            "In-seat USB outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 385 kg"
-          ]
+            "Carbon emissions estimate: 1265 kg"
+          ],
+          "overnight": true
         },
         {
           "departure_airport": {
-            "name": "Aeroporto Internacional de Charlotte/Douglas",
-            "id": "CLT",
-            "time": "2027-01-23 14:55"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-24 18:45"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-01-23 16:44"
+            "time": "2027-01-24 22:22"
           },
-          "duration": 109,
-          "airplane": "Airbus A321",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "duration": 217,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AA 1722",
-          "legroom": "76 cm",
+          "flight_number": "CM 434",
+          "legroom": "79 cm",
           "extensions": [
-            "Average legroom (76 cm)",
-            "Free Wi-Fi",
-            "In-seat power & USB outlets",
-            "Stream media to your device",
-            "Carbon emissions estimate: 326 kg"
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 620 kg"
           ]
         }
       ],
@@ -665,80 +351,355 @@
           "departure_airport": {
             "name": "Aeroporto Internacional de Orlando",
             "id": "MCO",
-            "time": "2027-02-09 18:40"
+            "time": "2027-02-07 14:26"
           },
           "arrival_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-02-09 20:02"
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 17:53"
           },
-          "duration": 82,
-          "airplane": "Airbus A319",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "duration": 207,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
           "travel_class": "Economy",
-          "flight_number": "AA 2872",
+          "flight_number": "CM 868",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 658 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-02-07 18:37"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+            "id": "GRU",
+            "time": "2027-02-08 03:35"
+          },
+          "duration": 418,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 810",
           "legroom": "76 cm",
           "extensions": [
             "Average legroom (76 cm)",
-            "Free Wi-Fi",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1253 kg"
+          ],
+          "overnight": true
+        }
+      ],
+      "outboundDuration": 1172,
+      "returnDuration": 669,
+      "outboundLayovers": [
+        {
+          "duration": 545,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
+        }
+      ],
+      "returnLayovers": [
+        {
+          "duration": 44,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
+        }
+      ],
+      "bookingToken": "WyJDalJJVUdKeVpIcEllVWREUkZWQlFXUnFNWGRDUnkwdExTMHRMUzEyZEdSNU1TMXVNVUZCUVVGQlIzTjVkbll3UjNSSlV6SkJFZzFEVFRnMk9IeERUVGd4TUNNeEdnc0k3YXRZRUFJYUEwSlNURGdjY08zR0R3PT0iLFtbIkdSVSIsIjIwMjctMDEtMjQiLCJQVFkiLG51bGwsIkNNIiwiNzQ0Il0sWyJQVFkiLCIyMDI3LTAxLTI0IiwiTUNPIixudWxsLCJDTSIsIjQzNCJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiUFRZIixudWxsLCJDTSIsIjg2OCJdLFsiUFRZIiwiMjAyNy0wMi0wNyIsIkdSVSIsbnVsbCwiQ00iLCI4MTAiXV1d",
+      "checkedAt": "2026-12-28T19:56:30.870556+00:00"
+    },
+    {
+      "routeId": "orlando-2027-teste",
+      "origin": "GRU",
+      "destination": "MCO",
+      "depart": "2027-01-24",
+      "returnDate": "2027-02-07",
+      "priceTotal": 36373,
+      "currency": "BRL",
+      "source": "SerpApi / Google Flights",
+      "priceType": "roundtrip_selection",
+      "roundTripConfirmed": true,
+      "passengers": {
+        "adults": 2,
+        "children": 1
+      },
+      "outboundFlights": [
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+            "id": "GRU",
+            "time": "2027-01-24 04:50"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-24 09:40"
+          },
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 744",
+          "legroom": "76 cm",
+          "extensions": [
+            "Average legroom (76 cm)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1265 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-24 18:45"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Orlando",
+            "id": "MCO",
+            "time": "2027-01-24 22:22"
+          },
+          "duration": 217,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 434",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 620 kg"
+          ]
+        }
+      ],
+      "returnFlights": [
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de Orlando",
+            "id": "MCO",
+            "time": "2027-02-07 08:46"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional O'Hare",
+            "id": "ORD",
+            "time": "2027-02-07 11:04"
+          },
+          "duration": 198,
+          "airplane": "Boeing 737",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "Economy",
+          "flight_number": "UA 2315",
+          "legroom": "76 cm",
+          "extensions": [
+            "Average legroom (76 cm)",
+            "Wi-Fi for a fee",
             "In-seat power outlet",
             "Stream media to your device",
-            "Carbon emissions estimate: 234 kg"
+            "Carbon emissions estimate: 541 kg"
           ]
         },
         {
           "departure_airport": {
-            "name": "Aeroporto Internacional de Miami",
-            "id": "MIA",
-            "time": "2027-02-09 21:00"
+            "name": "Aeroporto Internacional O'Hare",
+            "id": "ORD",
+            "time": "2027-02-07 17:50"
           },
           "arrival_airport": {
             "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
             "id": "GRU",
-            "time": "2027-02-10 07:35"
+            "time": "2027-02-08 07:15"
           },
-          "duration": 515,
-          "airplane": "Boeing 777",
-          "airline": "American",
-          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+          "duration": 625,
+          "airplane": "Boeing 787-10",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
           "travel_class": "Economy",
-          "flight_number": "AA 995",
+          "flight_number": "UA 845",
           "legroom": "79 cm",
           "extensions": [
             "Average legroom (79 cm)",
             "Wi-Fi for a fee",
             "In-seat power & USB outlets",
             "On-demand video",
-            "Carbon emissions estimate: 1519 kg"
+            "Carbon emissions estimate: 1413 kg"
           ],
           "overnight": true,
           "often_delayed_by_over_30_min": true
         }
       ],
-      "outboundDuration": 1119,
-      "returnDuration": 655,
+      "outboundDuration": 1172,
+      "returnDuration": 1229,
       "outboundLayovers": [
         {
-          "duration": 163,
-          "name": "Aeroporto Internacional de Miami",
-          "id": "MIA"
-        },
-        {
-          "duration": 195,
-          "name": "Aeroporto Internacional de Charlotte/Douglas",
-          "id": "CLT"
+          "duration": 545,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
         }
       ],
       "returnLayovers": [
         {
-          "duration": 58,
-          "name": "Aeroporto Internacional de Miami",
-          "id": "MIA"
+          "duration": 406,
+          "name": "Aeroporto Internacional O'Hare",
+          "id": "ORD"
         }
       ],
-      "bookingToken": "WyJDalJJZEU1S2QyWkNUbmxvU0VWQlZXRlVNM2RDUnkwdExTMHRMUzB0TFMxdmVXaDFNMEZCUVVGQlIzTjRjM0puUjBvdE1rRkJFZ3hCUVRJNE56SjhRVUU1T1RVYUN3aU1pMmdRQWhvRFFsSk1PQnh3MUxZUyIsW1siR1JVIiwiMjAyNy0wMS0yMyIsIk1JQSIsbnVsbCwiQUEiLCI5MDYiXSxbIk1JQSIsIjIwMjctMDEtMjMiLCJDTFQiLG51bGwsIkFBIiwiMjA2NSJdLFsiQ0xUIiwiMjAyNy0wMS0yMyIsIk1DTyIsbnVsbCwiQUEiLCIxNzIyIl1dLFtbIk1DTyIsIjIwMjctMDItMDkiLCJNSUEiLG51bGwsIkFBIiwiMjg3MiJdLFsiTUlBIiwiMjAyNy0wMi0wOSIsIkdSVSIsbnVsbCwiQUEiLCI5OTUiXV1d",
-      "checkedAt": "2026-12-28T00:51:58.245143+00:00"
+      "bookingToken": "WyJDalJJVUdKeVpIcEllVWREUkZWQlFXUnFNWGRDUnkwdExTMHRMUzEyZEdSNU1TMXVNVUZCUVVGQlIzTjVkbll3UjNSSlV6SkJFZzVWUVRJek1UVjhWVUU0TkRVak1Sb01DTzcvM1FFUUFob0RRbEpNT0J4dzhZb24iLFtbIkdSVSIsIjIwMjctMDEtMjQiLCJQVFkiLG51bGwsIkNNIiwiNzQ0Il0sWyJQVFkiLCIyMDI3LTAxLTI0IiwiTUNPIixudWxsLCJDTSIsIjQzNCJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiT1JEIixudWxsLCJVQSIsIjIzMTUiXSxbIk9SRCIsIjIwMjctMDItMDciLCJHUlUiLG51bGwsIlVBIiwiODQ1Il1dXQ==",
+      "checkedAt": "2026-12-28T19:56:30.870556+00:00"
+    },
+    {
+      "routeId": "orlando-2027-teste",
+      "origin": "GRU",
+      "destination": "MCO",
+      "depart": "2027-01-24",
+      "returnDate": "2027-02-07",
+      "priceTotal": 39660,
+      "currency": "BRL",
+      "source": "SerpApi / Google Flights",
+      "priceType": "roundtrip_selection",
+      "roundTripConfirmed": true,
+      "passengers": {
+        "adults": 2,
+        "children": 1
+      },
+      "outboundFlights": [
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+            "id": "GRU",
+            "time": "2027-01-24 04:50"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-24 09:40"
+          },
+          "duration": 410,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 744",
+          "legroom": "76 cm",
+          "extensions": [
+            "Average legroom (76 cm)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 1265 kg"
+          ],
+          "overnight": true
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional Tocumen",
+            "id": "PTY",
+            "time": "2027-01-24 18:45"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de Orlando",
+            "id": "MCO",
+            "time": "2027-01-24 22:22"
+          },
+          "duration": 217,
+          "airplane": "Boeing 737",
+          "airline": "COPA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/CM.png",
+          "travel_class": "Economy",
+          "flight_number": "CM 434",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 620 kg"
+          ]
+        }
+      ],
+      "returnFlights": [
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional de Orlando",
+            "id": "MCO",
+            "time": "2027-02-07 19:17"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional Washington Dulles",
+            "id": "IAD",
+            "time": "2027-02-07 21:29"
+          },
+          "duration": 132,
+          "airplane": "Boeing 737MAX 9 Passenger",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "Economy",
+          "flight_number": "UA 1997",
+          "legroom": "76 cm",
+          "extensions": [
+            "Average legroom (76 cm)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 325 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Aeroporto Internacional Washington Dulles",
+            "id": "IAD",
+            "time": "2027-02-07 22:25"
+          },
+          "arrival_airport": {
+            "name": "Aeroporto Internacional de São Paulo/Guarulhos–Governador André Franco Montoro",
+            "id": "GRU",
+            "time": "2027-02-08 10:20"
+          },
+          "duration": 595,
+          "airplane": "Boeing 767",
+          "airline": "United",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+          "travel_class": "Economy",
+          "flight_number": "UA 861",
+          "legroom": "79 cm",
+          "extensions": [
+            "Average legroom (79 cm)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 1973 kg"
+          ],
+          "overnight": true,
+          "often_delayed_by_over_30_min": true
+        }
+      ],
+      "outboundDuration": 1172,
+      "returnDuration": 783,
+      "outboundLayovers": [
+        {
+          "duration": 545,
+          "name": "Aeroporto Internacional Tocumen",
+          "id": "PTY"
+        }
+      ],
+      "returnLayovers": [
+        {
+          "duration": 56,
+          "name": "Aeroporto Internacional Washington Dulles",
+          "id": "IAD"
+        }
+      ],
+      "bookingToken": "WyJDalJJVUdKeVpIcEllVWREUkZWQlFXUnFNWGRDUnkwdExTMHRMUzEyZEdSNU1TMXVNVUZCUVVGQlIzTjVkbll3UjNSSlV6SkJFZ3hWUVRFNU9UZDhWVUU0TmpFYURBaWRpUElCRUFJYUEwSlNURGdjY0lqUEtnPT0iLFtbIkdSVSIsIjIwMjctMDEtMjQiLCJQVFkiLG51bGwsIkNNIiwiNzQ0Il0sWyJQVFkiLCIyMDI3LTAxLTI0IiwiTUNPIixudWxsLCJDTSIsIjQzNCJdXSxbWyJNQ08iLCIyMDI3LTAyLTA3IiwiSUFEIixudWxsLCJVQSIsIjE5OTciXSxbIklBRCIsIjIwMjctMDItMDciLCJHUlUiLG51bGwsIlVBIiwiODYxIl1dXQ==",
+      "checkedAt": "2026-12-28T19:56:30.870556+00:00"
     }
   ],
   "errors": [],
@@ -747,8 +708,8 @@
   "query": {
     "origin": "GRU",
     "destination": "MCO",
-    "depart": "2027-01-23",
-    "returnDate": "2027-02-09",
+    "depart": "2027-01-24",
+    "returnDate": "2027-02-07",
     "adults": 2,
     "children": 1
   }
