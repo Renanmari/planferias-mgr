@@ -1992,5 +1992,20 @@
     "apiQueries": 2,
     "lowestRoundTripPrice": 13521,
     "currency": "BRL"
+  },
+  {
+    "checkedAt": "2026-12-29T03:34:18.630147+00:00",
+    "status": "completed",
+    "query": {
+      "origin": "GRU",
+      "destination": "MCO",
+      "depart": "2027-01-24",
+      "returnDate": "2027-02-08",
+      "adults": 2,
+      "children": 1
+    },
+    "apiQueries": 2,
+    "lowestRoundTripPrice": 14681,
+    "currency": "BRL"
   }
 ]
